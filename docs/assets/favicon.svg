@@ -4,8 +4,8 @@
     <!-- Palette from the device rendering: light-blue chip, gold electrodes,
          blue light scattering out of the waveguide facet. -->
     <linearGradient id="tile" x1="0" y1="0" x2="0.35" y2="1">
-      <stop offset="0" stop-color="#cbe2f2"/>
-      <stop offset="1" stop-color="#93bcd9"/>
+      <stop offset="0" stop-color="#b0cee6"/>
+      <stop offset="1" stop-color="#74a3c6"/>
     </linearGradient>
     <!-- userSpaceOnUse: a purely vertical stroke has a zero-width bounding box, and an
          objectBoundingBox gradient would make it disappear entirely. -->
