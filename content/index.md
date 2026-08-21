@@ -3,8 +3,8 @@ title: "About"
 math: true
 ---
 
-I am a PhD student in Electrical and Computer Engineering at the **University of
-Michigan**, where I have been part of the
+I am a PhD student at the **University of Michigan**, where I have been part of
+the
 [Large-scale Integrated Photonics (LSIP)](https://lsip.engin.umich.edu/) group
 since February 2024, first as an undergraduate researcher.
 Advisor: [Prof. Di Liang](https://lsip.engin.umich.edu/);
