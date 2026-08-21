@@ -219,6 +219,7 @@ def build() -> None:
         lstrip_blocks=False,
     )
     css = (ROOT / "assets" / "style.css").read_bytes()
+    ico = (ROOT / "assets" / "favicon.svg").read_bytes()
     data = {}
     for stem in DATA_PAGES:
         entry_items, entry_groups = prepare_entries(site.get(stem))
@@ -230,7 +231,8 @@ def build() -> None:
     env.globals.update(
         data=data,
         person_ld=build_person_ld(site, all_links),
-        asset_v=hashlib.sha256(css).hexdigest()[:8],   # cache-busting fingerprint for style.css
+        asset_v=hashlib.sha256(css).hexdigest()[:8],     # cache-busting fingerprint for style.css
+        favicon_v=hashlib.sha256(ico).hexdigest()[:8],   # same, for the favicon
         site=site,
         build_year=today.year,
         build_date=today.strftime("%B %Y"),
