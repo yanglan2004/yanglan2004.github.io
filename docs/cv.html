@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV · Yang Lan</title>
+<meta name="description" content="Yang Lan — PhD student in the LSIP group at the University of Michigan, working on thin-film lithium tantalate electro-optic modulators.">
+<meta name="author" content="Yang Lan">
+<meta property="og:title" content="CV">
+<meta property="og:description" content="Yang Lan — PhD student in the LSIP group at the University of Michigan, working on thin-film lithium tantalate electro-optic modulators.">
+<meta property="og:type" content="website">
+<script>
+// 在首次绘制前定好主题，避免深色下闪一下白屏
+(function () {
+  var saved = null;
+  try { saved = localStorage.getItem("theme"); } catch (e) {}
+  document.documentElement.setAttribute("data-theme", saved || "dark");
+})();
+</script>
+<link rel="stylesheet" href="/assets/style.css?v=37b43863">
+<link rel="icon" href="/assets/favicon.svg"><script>
+window.MathJax = {tex: {inlineMath: [['$', '$'], ['\\(', '\\)']]}, options: {skipHtmlTags: ['script','noscript','style','textarea','pre']}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <a class="brand" href="/">Yang Lan</a>
+  <nav>    <a href="/">About</a>    <a href="/publications.html">Publications</a>    <a href="/talks.html">Talks</a>    <a href="/awards.html">Awards</a>    <a href="/blog/">Blog</a>    <a href="/cv.html" class="active" aria-current="page">CV</a>    <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Toggle dark mode">
+      <span class="icon-light">☾</span><span class="icon-dark">☀</span>
+    </button>
+  </nav>
+</header>
+
+<main id="main">
+<article class="prose">
+  <h1>CV</h1>
+  <!-- 想直接挂 PDF：把 CV.pdf 丢进 assets/，再把 site.yaml 里 "CV (PDF)" 的 url
+     填成 /assets/CV.pdf。这一页保留做在线简版。 -->
+
+<h2 id="education">Education</h2>
+<dl>
+<dt><strong>PhD, Electrical and Computer Engineering</strong> — University of Michigan, Ann Arbor, Jan 2026 – present</dt>
+<dd>Thin-film lithium tantalate electro-optic modulators, LSIP group. Advisor: Prof. Di Liang.</dd>
+<dt><strong>Bachelor of Electrical Engineering</strong> — University of Michigan, Ann Arbor, 2022 – Dec 2025</dt>
+<dd>GPA 4.0/4.0, completed in 3.5 years. University Honors and Dean&rsquo;s List, 2022–2025;
+  James B. Angell Scholar; EECS Outstanding Research Award, 2024–25.
+  <!-- TODO 待确认起始时间：CV 上写的是 "Dec 2022 — Dec 2025"，但那样只有 3 年，
+       和 "3.5 年读完" 对不上。如果是 2022 年秋入学，CV 那行也该改成 Sep/Aug 2022。 --></dd>
+</dl>
+<h2 id="research-experience">Research experience</h2>
+<p>All in <strong>Prof. Di Liang&rsquo;s LSIP group</strong>, University of Michigan, Ann Arbor.</p>
+<dl>
+<dt><strong>Integrated photonics on thin-film lithium tantalate / lithium niobate</strong> — May 2025 – present</dt>
+<dd>Joint supervision with Dr. Mengyue Xu. End-to-end design and fabrication of monolithic
+  TFLT/TFLN devices (EBL, etching, lift-off), reaching <strong>&lt; 0.2 dB/cm</strong> propagation loss and
+  intrinsic <strong>Q &gt; 600,000</strong>. O-band MZMs with a record-high bandwidth/$V_\pi^2$ metric:
+  <strong>3-dB bandwidth &gt; 110 GHz at $V_\pi$ = 1 V</strong>, with the RF characterisation to 110 GHz
+  carried out independently on a VNA. With Nokia Bell Labs, validated the platform in
+  high-speed transmission at <strong>768 (536) Gbit/s</strong> line (net) using PAM4/6/8 and PS-PAM16.</dd>
+<dt><strong>Micro-transfer-printed TFLN-on-silicon</strong> — May 2025 – present</dt>
+<dd>Michigan Undergraduate Research in Quantum (MURiQ) program. Led fabrication of
+  heterogeneous TFLN-on-Si devices by micro-transfer printing, and contributed device
+  designs and layouts to an <strong>Intel multi-project wafer run</strong>.</dd>
+<dt><strong>Silicon photonic neural network architecture</strong> — Aug 2024 – present</dt>
+<dd>PURE-ECE program. Proposed a compressed optical neural network architecture for AI
+  acceleration: <strong>132.2 TOPS/mm²</strong> throughput and a <strong>332× chip-area reduction</strong> for a
+  scaled-up 784×784 MNIST network. Accepted to the <em>2025 IEEE Silicon Photonics Conference</em>.</dd>
+<dt><strong>On-chip MDM and CWDM devices</strong> — Oct 2024 – present</dt>
+<dd>A 1×4 CWDM structure on the <strong>AIM Photonics</strong> silicon platform as part of new PDK
+  development, a broadband 3 dB add–drop coupler with fabrication-tolerance optimisation,
+  and a 1×4 mode-division-multiplexing structure on SiN.</dd>
+<dt><strong>Loop mirrors for an ultralow-noise widely tunable laser</strong> — Feb 2024 – Sept 2024</dt>
+<dd>Optimised Si and SiN loop-mirror structures in Lumerical FDTD/MODE, analysed and
+  mitigated thermal crosstalk between MZI arms (Lumerical HEAT), and explored multi-ring
+  mirrors giving Vernier FSRs with <strong>SMSR &gt; 16 dB</strong>.</dd>
+</dl>
+<h2 id="technical-skills">Technical skills</h2>
+<ul>
+<li><strong>Programming</strong> — Python, MATLAB, C++, Java, Swift, LaTeX</li>
+<li><strong>Simulation &amp; design</strong> — Ansys HFSS, COMSOL, Lumerical (FDTD, MODE, INTERCONNECT, CHARGE), Tidy3D, Optiwave, KLayout, gdsfactory</li>
+<li><strong>RF &amp; optical characterisation</strong> — Keysight M8195A AWG, Keysight PNA (to 110 GHz), high-speed oscilloscopes, optical spectrum analysers</li>
+<li><strong>Cleanroom fabrication</strong> — lithography (JEOL e-beam, Heidelberg DWL66+), thin-film deposition (e-beam, ALD, PECVD), etching (ICP-RIE, ion mill, XeF₂), metrology (SEM, AFM, ellipsometer)</li>
+<li><strong>Languages</strong> — Chinese (native), English</li>
+</ul>
+<h2 id="awards">Awards</h2>
+<ul>
+<li><strong>Qualcomm Innovation Fellowship (QIF), North America</strong> — Qualcomm, 2026
+  <br>One of 16 winning teams out of 392. Project <em>HERO-6G: Heterogeneous Electro-optic RF-Optical Front-End for 6G</em>, with Jinze Shi</li>
+<li><strong>CRA Outstanding Undergraduate Researcher Award, Honorable Mention</strong> — Computing Research Association, 2025–26</li>
+<li><strong>EECS Outstanding Research Award</strong> — University of Michigan, 2024–25</li>
+<li><strong>Ernest W. Reynolds Endowed Scholarship in Electrical Engineering</strong> — University of Michigan, 2025</li>
+<li><strong>University Honors</strong>, <strong>Dean&rsquo;s List</strong>, and <strong>James B. Angell Scholar</strong> (2025) — University of Michigan, 2022–2025</li>
+</ul>
+<p>Details on the <a href="/awards.html">awards page</a>.</p>
+</article>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; 2026 Yang Lan · Built with a small Python script. Source on GitHub.</p>
+  <p class="updated">Last updated August 2026</p>
+</footer>
+<script>
+document.getElementById("theme-toggle").addEventListener("click", function () {
+  var root = document.documentElement;
+  var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+  root.setAttribute("data-theme", next);
+  try { localStorage.setItem("theme", next); } catch (e) {}
+});
+</script>
+</body>
+</html>

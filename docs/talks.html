@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Talks · Yang Lan</title>
+<meta name="description" content="Yang Lan — PhD student in the LSIP group at the University of Michigan, working on thin-film lithium tantalate electro-optic modulators.">
+<meta name="author" content="Yang Lan">
+<meta property="og:title" content="Talks">
+<meta property="og:description" content="Yang Lan — PhD student in the LSIP group at the University of Michigan, working on thin-film lithium tantalate electro-optic modulators.">
+<meta property="og:type" content="website">
+<script>
+// 在首次绘制前定好主题，避免深色下闪一下白屏
+(function () {
+  var saved = null;
+  try { saved = localStorage.getItem("theme"); } catch (e) {}
+  document.documentElement.setAttribute("data-theme", saved || "dark");
+})();
+</script>
+<link rel="stylesheet" href="/assets/style.css?v=37b43863">
+<link rel="icon" href="/assets/favicon.svg"></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <a class="brand" href="/">Yang Lan</a>
+  <nav>    <a href="/">About</a>    <a href="/publications.html">Publications</a>    <a href="/talks.html" class="active" aria-current="page">Talks</a>    <a href="/awards.html">Awards</a>    <a href="/blog/">Blog</a>    <a href="/cv.html">CV</a>    <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Toggle dark mode">
+      <span class="icon-light">☾</span><span class="icon-dark">☀</span>
+    </button>
+  </nav>
+</header>
+
+<main id="main">
+<article class="prose">
+  <h1>Talks</h1><!-- 条目在 site.yaml 的 talks: 里维护。type 可填 invited / contributed / poster。 -->
+
+<p>Conference presentations, posters, and invited seminars.</p>  <h2 class="year">2026</h2>
+<ol class="pub-list">  <li class="pub has-thumb">    <a class="pub-thumb" href="/assets/chip-under-test.jpg" aria-label="Figure for: Sub-V-driven 110-GHz O-band Electro-optic Modulator on Thin-film Lithium Tantalate">
+      <img src="/assets/chip-under-test.jpg" alt="The fabricated TFLT modulator under test: a GSG probe on the gold travelling-wave electrodes, with fibres coupled at both facets" loading="lazy">
+    </a>    <div class="pub-body">
+      <div class="pub-title">Sub-V-driven 110-GHz O-band Electro-optic Modulator on Thin-film Lithium Tantalate</div>
+      <div class="pub-venue">
+        <em>OFC 2026, paper W1A.4</em>, Los Angeles, CA, USA · March 19, 2026, 09:00–09:15<span class="tag tag-contributed">contributed</span>      </div>    </div>
+  </li></ol><h2 class="year">2025</h2>
+<ol class="pub-list">  <li class="pub">    <div class="pub-body">
+      <div class="pub-title">Broadband Non-Resonant Electro-Optic Frequency Combs based on Thin-Film Lithium Tantalate</div>
+      <div class="pub-venue">
+        <em>FiO/LS Symposium on Undergraduate Research</em> · 2025<span class="tag tag-contributed">contributed</span>      </div><div class="pub-note">Oral presentation. With M. Xu and D. Liang.</div>    </div>
+  </li>  <li class="pub">    <div class="pub-body">
+      <div class="pub-title">Integrated Electro-Optic Frequency Combs on Thin-Film Lithium Tantalate</div>
+      <div class="pub-venue">
+        <em>UM REU Symposium</em>, University of Michigan, Ann Arbor, MI · August 2025<span class="tag tag-contributed">contributed</span>      </div><div class="pub-note">Oral presentation. Advised by M. Xu and D. Liang.</div>    </div>
+  </li></ol>
+</article>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; 2026 Yang Lan · Built with a small Python script. Source on GitHub.</p>
+  <p class="updated">Last updated August 2026</p>
+</footer>
+<script>
+document.getElementById("theme-toggle").addEventListener("click", function () {
+  var root = document.documentElement;
+  var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+  root.setAttribute("data-theme", next);
+  try { localStorage.setItem("theme", next); } catch (e) {}
+});
+</script>
+</body>
+</html>

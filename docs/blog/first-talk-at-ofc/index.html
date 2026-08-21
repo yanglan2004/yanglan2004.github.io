@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two papers, one week: OFC 2026 · Yang Lan</title>
+<meta name="description" content="My first conference talk, a post-deadline paper, and the end of one chapter as another begins.">
+<meta name="author" content="Yang Lan">
+<meta property="og:title" content="Two papers, one week: OFC 2026">
+<meta property="og:description" content="My first conference talk, a post-deadline paper, and the end of one chapter as another begins.">
+<meta property="og:type" content="website">
+<script>
+// 在首次绘制前定好主题，避免深色下闪一下白屏
+(function () {
+  var saved = null;
+  try { saved = localStorage.getItem("theme"); } catch (e) {}
+  document.documentElement.setAttribute("data-theme", saved || "dark");
+})();
+</script>
+<link rel="stylesheet" href="/assets/style.css?v=37b43863">
+<link rel="icon" href="/assets/favicon.svg"><script>
+window.MathJax = {tex: {inlineMath: [['$', '$'], ['\\(', '\\)']]}, options: {skipHtmlTags: ['script','noscript','style','textarea','pre']}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <a class="brand" href="/">Yang Lan</a>
+  <nav>    <a href="/">About</a>    <a href="/publications.html">Publications</a>    <a href="/talks.html">Talks</a>    <a href="/awards.html">Awards</a>    <a href="/blog/" class="active" aria-current="page">Blog</a>    <a href="/cv.html">CV</a>    <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Toggle dark mode">
+      <span class="icon-light">☾</span><span class="icon-dark">☀</span>
+    </button>
+  </nav>
+</header>
+
+<main id="main">
+<article class="prose post">
+  <h1>Two papers, one week: OFC 2026</h1>
+  <div class="post-meta"><time datetime="2026-03-19">March 19, 2026</time> · OFC, modulator, TFLT</div>
+  <figure>
+  <img src="/assets/ofc2026-room.jpg" alt="A full session room at OFC 2026" loading="lazy">
+  <figcaption>Session W1A at OFC 2026.</figcaption>
+</figure>
+
+<p>Thank you to everyone who came to my talk. It is hard to put into words how
+exciting it was to give my first talk at a formal conference and to look up at a
+room full of people.</p>
+<figure>
+  <img src="/assets/ofc2026-talk.jpg" alt="Presenting paper W1A.4 at the podium" loading="lazy">
+  <figcaption>Presenting W1A.4.</figcaption>
+</figure>
+
+<p>Two TFLT modulator results from our group were at OFC this year:</p>
+<ul>
+<li><strong>W1A.4</strong> — <em>Sub-V-driven 110-GHz O-band Electro-optic Modulator on Thin-film
+  Lithium Tantalate</em>, which I presented on the Wednesday morning.</li>
+<li><strong>Th4A.2</strong> — <em>C-Band 110-GHz-Bandwidth Thin-Film Lithium Tantalate Modulator
+  Enabling 768 (536) Gbit/s Line (Net) Data Rates</em>, selected as a <strong>post-deadline
+  paper</strong> and presented by Dr. Mengyue Xu. A C-band TFLT Mach–Zehnder modulator
+  with $V_\pi = 1.35$ V and &gt;110 GHz electro-optic bandwidth, reaching a
+  record-high line (net) data rate of 768 (536) Gbit/s on this platform.</li>
+</ul>
+<p>These two works are especially meaningful to me because they mark the final
+stage of my undergraduate journey. After three and a half years of undergraduate
+study, I began a new chapter this January as a PhD student in <strong>LSIP</strong> in the
+Department of Electrical and Computer Engineering at the University of Michigan.
+It felt very fitting to watch one chapter close and another open at the same
+conference.</p>
+<figure>
+  <img src="/assets/ofc2026-venue.jpg" alt="Outside the OFC 2026 convention centre with Dr. Mengyue Xu and Prof. Di Liang" loading="lazy">
+  <figcaption>Outside the convention centre, with Dr. Mengyue Xu and Prof. Di Liang.</figcaption>
+</figure>
+
+<p>I would like to sincerely thank <strong>Dr. Mengyue Xu</strong> for her guidance, patience,
+and support throughout my research journey — she has played an enormous part in
+my growth as a researcher. I am also deeply grateful to <strong>Prof. Di Liang</strong> for
+his generous support, his guidance, and the opportunities and resources he has
+given me; I feel fortunate to have joined LSIP so soon after arriving at Michigan
+and to be growing in such an inspiring group. Many thanks as well to
+<strong>Dr. Di Che</strong>, <strong>Jinze Shi</strong>, and all my colleagues in LSIP.</p>
+<p>Being at OFC was also a chance to see firsthand how quickly this field is
+moving. This is only the beginning of my PhD, and I hope the next few years
+bring more results worth sharing.</p>
+  <p class="back"><a href="/blog/">← All posts</a></p>
+</article>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; 2026 Yang Lan · Built with a small Python script. Source on GitHub.</p>
+  <p class="updated">Last updated August 2026</p>
+</footer>
+<script>
+document.getElementById("theme-toggle").addEventListener("click", function () {
+  var root = document.documentElement;
+  var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+  root.setAttribute("data-theme", next);
+  try { localStorage.setItem("theme", next); } catch (e) {}
+});
+</script>
+</body>
+</html>

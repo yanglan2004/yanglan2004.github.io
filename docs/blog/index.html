@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog · Yang Lan</title>
+<meta name="description" content="Yang Lan — PhD student in the LSIP group at the University of Michigan, working on thin-film lithium tantalate electro-optic modulators.">
+<meta name="author" content="Yang Lan">
+<meta property="og:title" content="Blog">
+<meta property="og:description" content="Yang Lan — PhD student in the LSIP group at the University of Michigan, working on thin-film lithium tantalate electro-optic modulators.">
+<meta property="og:type" content="website">
+<script>
+// 在首次绘制前定好主题，避免深色下闪一下白屏
+(function () {
+  var saved = null;
+  try { saved = localStorage.getItem("theme"); } catch (e) {}
+  document.documentElement.setAttribute("data-theme", saved || "dark");
+})();
+</script>
+<link rel="stylesheet" href="/assets/style.css?v=37b43863">
+<link rel="icon" href="/assets/favicon.svg"></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <a class="brand" href="/">Yang Lan</a>
+  <nav>    <a href="/">About</a>    <a href="/publications.html">Publications</a>    <a href="/talks.html">Talks</a>    <a href="/awards.html">Awards</a>    <a href="/blog/" class="active" aria-current="page">Blog</a>    <a href="/cv.html">CV</a>    <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Toggle dark mode">
+      <span class="icon-light">☾</span><span class="icon-dark">☀</span>
+    </button>
+  </nav>
+</header>
+
+<main id="main">
+<article class="prose">
+  <h1>Blog</h1><p>Notes on device design, simulation, and things that took me longer than they
+should have.</p>  <ul class="post-list">    <li>
+      <a class="post-link" href="/blog/first-talk-at-ofc/">Two papers, one week: OFC 2026</a>
+      <div class="post-meta"><time datetime="2026-03-19">March 19, 2026</time> · OFC, modulator, TFLT</div><p class="post-summary">My first conference talk, a post-deadline paper, and the end of one chapter as another begins.</p>    </li>  </ul></article>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; 2026 Yang Lan · Built with a small Python script. Source on GitHub.</p>
+  <p class="updated">Last updated August 2026</p>
+</footer>
+<script>
+document.getElementById("theme-toggle").addEventListener("click", function () {
+  var root = document.documentElement;
+  var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+  root.setAttribute("data-theme", next);
+  try { localStorage.setItem("theme", next); } catch (e) {}
+});
+</script>
+</body>
+</html>

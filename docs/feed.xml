@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Yang Lan — Blog</title>
+    <link>https://yanglan2004.github.io/blog/</link>
+    <atom:link href="https://yanglan2004.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Yang Lan — PhD student in the LSIP group at the University of Michigan, working on thin-film lithium tantalate electro-optic modulators.</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 21 Aug 2026 07:17:59 +0000</lastBuildDate>
+    <item>
+      <title>Two papers, one week: OFC 2026</title>
+      <link>https://yanglan2004.github.io/blog/first-talk-at-ofc/</link>
+      <guid isPermaLink="true">https://yanglan2004.github.io/blog/first-talk-at-ofc/</guid>
+      <pubDate>Thu, 19 Mar 2026 12:00:00 +0000</pubDate>
+      <description>My first conference talk, a post-deadline paper, and the end of one chapter as another begins.</description>
+    </item>
+  </channel>
+</rss>

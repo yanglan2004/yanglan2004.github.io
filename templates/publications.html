@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% import "_sections.html" as sections %}
+{% block content %}
+<article class="prose">
+  <h1>{{ page.heading or page.title }}</h1>
+  {%- if intro %}{{ intro|safe }}{% endif %}
+  {{ sections.publications(data.publications.groups) }}
+</article>
+{% endblock %}

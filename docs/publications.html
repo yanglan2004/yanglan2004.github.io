@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publications · Yang Lan</title>
+<meta name="description" content="Yang Lan — PhD student in the LSIP group at the University of Michigan, working on thin-film lithium tantalate electro-optic modulators.">
+<meta name="author" content="Yang Lan">
+<meta property="og:title" content="Publications">
+<meta property="og:description" content="Yang Lan — PhD student in the LSIP group at the University of Michigan, working on thin-film lithium tantalate electro-optic modulators.">
+<meta property="og:type" content="website">
+<script>
+// 在首次绘制前定好主题，避免深色下闪一下白屏
+(function () {
+  var saved = null;
+  try { saved = localStorage.getItem("theme"); } catch (e) {}
+  document.documentElement.setAttribute("data-theme", saved || "dark");
+})();
+</script>
+<link rel="stylesheet" href="/assets/style.css?v=37b43863">
+<link rel="icon" href="/assets/favicon.svg"></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <a class="brand" href="/">Yang Lan</a>
+  <nav>    <a href="/">About</a>    <a href="/publications.html" class="active" aria-current="page">Publications</a>    <a href="/talks.html">Talks</a>    <a href="/awards.html">Awards</a>    <a href="/blog/">Blog</a>    <a href="/cv.html">CV</a>    <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Toggle dark mode">
+      <span class="icon-light">☾</span><span class="icon-dark">☀</span>
+    </button>
+  </nav>
+</header>
+
+<main id="main">
+<article class="prose">
+  <h1>Publications (first / co-first)</h1><!-- 论文条目在 site.yaml 的 publications: 里维护，不在这个文件里。 -->
+<!-- heading 是页面大标题，title 是浏览器标签页和搜索结果里的标题，分开设。 -->
+
+<p>† denotes equal contribution. A full list is also on my <a href="https://scholar.google.com/citations?user=UyqXC0cAAAAJ&amp;hl=en">Google Scholar profile</a>.</p>  <h2 class="year">2026</h2>
+<ol class="pub-list">  <li class="pub has-thumb">    <a class="pub-thumb" href="/assets/cband-eyes.jpg" aria-label="Figure for: C-Band 110-GHz-Bandwidth Thin-Film Lithium Tantalate Modulator Enabling 768 (536) Gbit/s Line (Net) Data Rates">
+      <img src="/assets/cband-eyes.jpg" alt="Recovered eye diagrams of 226 Gbaud PAM4, PAM6, and PAM8 signals from the C-band TFLT modulator" loading="lazy">
+    </a>    <div class="pub-body">
+      <div class="pub-title">C-Band 110-GHz-Bandwidth Thin-Film Lithium Tantalate Modulator Enabling 768 (536) Gbit/s Line (Net) Data Rates</div>
+      <div class="pub-authors">Mengyue Xu†, <strong>Yang Lan</strong>†, Di Che†, Jinze Shi, and Di Liang</div>
+      <div class="pub-venue">
+        <em>Optical Fiber Communication Conference (OFC) 2026, paper Th4A.2</em><span class="tag tag-post-deadline">post-deadline</span>      </div><div class="pub-note">† Equal contribution — co-first authors.</div>      <div class="pub-links"><a href="https://ieeexplore.ieee.org/document/11524233">IEEE Xplore</a>      </div>    </div>
+  </li>  <li class="pub has-thumb">    <a class="pub-thumb" href="/assets/device-schematic.jpg" aria-label="Figure for: Sub-V-driven 110-GHz O-band Electro-optic Modulator on Thin-film Lithium Tantalate">
+      <img src="/assets/device-schematic.jpg" alt="Schematic of the TFLT Mach-Zehnder modulator: LT waveguide with capacitively loaded travelling-wave electrodes over an air trench undercut in silicon" loading="lazy">
+    </a>    <div class="pub-body">
+      <div class="pub-title">Sub-V-driven 110-GHz O-band Electro-optic Modulator on Thin-film Lithium Tantalate</div>
+      <div class="pub-authors">Mengyue Xu†, <strong>Yang Lan</strong>†, Jinze Shi, and Di Liang</div>
+      <div class="pub-venue">
+        <em>Optical Fiber Communication Conference (OFC) 2026, paper W1A.4</em><span class="tag tag-conference">conference</span>      </div><div class="pub-note">† Equal contribution — co-first authors.</div>      <div class="pub-links"><a href="https://ieeexplore.ieee.org/document/11525099">IEEE Xplore</a>      </div>    </div>
+  </li></ol>
+</article>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; 2026 Yang Lan · Built with a small Python script. Source on GitHub.</p>
+  <p class="updated">Last updated August 2026</p>
+</footer>
+<script>
+document.getElementById("theme-toggle").addEventListener("click", function () {
+  var root = document.documentElement;
+  var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+  root.setAttribute("data-theme", next);
+  try { localStorage.setItem("theme", next); } catch (e) {}
+});
+</script>
+</body>
+</html>

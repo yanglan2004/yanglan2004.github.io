@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+{% import "_sections.html" as sections %}
+{% block content %}
+<section class="hero">
+  <div class="hero-main">
+    {%- if site.photo %}
+    <img class="portrait" src="{{ site.photo }}" alt="Portrait of {{ site.name }}" width="178" height="222">
+    {%- endif %}
+    <div class="hero-text">
+      <h1>{{ site.name }}{% if site.name_cn %} <span class="name-cn">{{ site.name_cn }}</span>{% endif %}</h1>
+      {%- if site.tagline %}<p class="tagline">{{ site.tagline }}</p>{% endif %}
+      {%- if site.affiliation or site.location %}
+      <p class="meta">
+        {%- if site.affiliation %}{{ site.affiliation }}{% if site.location %}<br>{% endif %}{% endif %}
+        {%- if site.location %}{{ site.location }}{% endif %}
+      </p>
+      {%- endif %}
+      {%- if links %}
+      <p class="links">
+        {%- for l in links %}<a href="{{ l.url }}">{{ l.name }}</a>{% if not loop.last %} <span class="sep">/</span> {% endif %}{% endfor %}
+      </p>
+      {%- endif %}
+    </div>
+  </div>
+
+  {%- if site.research_interests %}
+  <aside class="hero-interests">
+    <h2>Research Interests</h2>
+    <ul>
+      {%- for item in site.research_interests %}
+      <li>{{ item }}</li>
+      {%- endfor %}
+    </ul>
+  </aside>
+  {%- endif %}
+</section>
+
+<section class="about{% if site.hero_banner %} has-figure{% endif %}">
+  <div class="prose about-text">
+{{ content|safe }}
+  </div>
+  {%- if site.hero_banner %}
+  <figure class="about-figure">
+    <img src="{{ site.hero_banner }}" alt="{{ site.hero_banner_alt }}">
+  </figure>
+  {%- endif %}
+</section>
+
+{%- if news %}
+<section class="news">
+  <h2>News</h2>
+  <ul class="news-list">
+    {%- for n in news[:site.news_limit] %}
+    <li><span class="news-date">{{ n.date }}</span><span class="news-text">{{ n.html|safe }}</span></li>
+    {%- endfor %}
+  </ul>
+  {%- if news|length > site.news_limit %}
+  <details class="news-more">
+    <summary>Earlier news</summary>
+    <ul class="news-list">
+      {%- for n in news[site.news_limit:] %}
+      <li><span class="news-date">{{ n.date }}</span><span class="news-text">{{ n.html|safe }}</span></li>
+      {%- endfor %}
+    </ul>
+  </details>
+  {%- endif %}
+</section>
+{%- endif %}
+
+{%- if data.publications.groups %}
+<section class="prose home-section">
+  <h2 class="section-head"><a href="/publications.html">Publications</a></h2>
+  {{ sections.publications(data.publications.groups) }}
+</section>
+{%- endif %}
+
+{%- if data.talks.groups %}
+<section class="prose home-section">
+  <h2 class="section-head"><a href="/talks.html">Talks</a></h2>
+  {{ sections.talks(data.talks.groups) }}
+</section>
+{%- endif %}
+
+{%- if data.awards.entries %}
+<section class="prose home-section">
+  <h2 class="section-head"><a href="/awards.html">Awards</a></h2>
+  {{ sections.awards(data.awards.entries) }}
+</section>
+{%- endif %}
+{% endblock %}

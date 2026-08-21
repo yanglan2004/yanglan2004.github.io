@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awards · Yang Lan</title>
+<meta name="description" content="Yang Lan — PhD student in the LSIP group at the University of Michigan, working on thin-film lithium tantalate electro-optic modulators.">
+<meta name="author" content="Yang Lan">
+<meta property="og:title" content="Awards">
+<meta property="og:description" content="Yang Lan — PhD student in the LSIP group at the University of Michigan, working on thin-film lithium tantalate electro-optic modulators.">
+<meta property="og:type" content="website">
+<script>
+// 在首次绘制前定好主题，避免深色下闪一下白屏
+(function () {
+  var saved = null;
+  try { saved = localStorage.getItem("theme"); } catch (e) {}
+  document.documentElement.setAttribute("data-theme", saved || "dark");
+})();
+</script>
+<link rel="stylesheet" href="/assets/style.css?v=37b43863">
+<link rel="icon" href="/assets/favicon.svg"></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <a class="brand" href="/">Yang Lan</a>
+  <nav>    <a href="/">About</a>    <a href="/publications.html">Publications</a>    <a href="/talks.html">Talks</a>    <a href="/awards.html" class="active" aria-current="page">Awards</a>    <a href="/blog/">Blog</a>    <a href="/cv.html">CV</a>    <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Toggle dark mode">
+      <span class="icon-light">☾</span><span class="icon-dark">☀</span>
+    </button>
+  </nav>
+</header>
+
+<main id="main">
+<article class="prose">
+  <h1>Awards</h1><!-- 条目在 site.yaml 的 awards: 里维护。 -->  <ul class="award-list">  <li>
+    <span class="award-year">2026</span>
+    <span class="award-body">
+      <span class="award-name"><a href="https://www.qualcomm.com/research/university-relations/innovation-fellowship/2026-north-america">Qualcomm Innovation Fellowship (QIF), North America</a></span><span class="award-org">Qualcomm</span><span class="award-note">One of 16 winning teams out of 392. With Jinze Shi. Project: Heterogeneous Electro-optic RF-Optical Front-End for 6G (HERO-6G).</span>    </span>
+  </li>  <li>
+    <span class="award-year">2025–26</span>
+    <span class="award-body">
+      <span class="award-name">CRA Outstanding Undergraduate Researcher Award — Honorable Mention</span><span class="award-org">Computing Research Association</span><span class="award-note">Recognises undergraduates at North American colleges and universities who show exceptional potential in computing research.</span>    </span>
+  </li>  <li>
+    <span class="award-year">2024–25</span>
+    <span class="award-body">
+      <span class="award-name">EECS Outstanding Research Award</span><span class="award-org">University of Michigan, EECS</span><span class="award-note">One undergraduate per program (EE, CE, CS) each year, for an outstanding research project beyond coursework.</span>    </span>
+  </li>  <li>
+    <span class="award-year">2025</span>
+    <span class="award-body">
+      <span class="award-name">Ernest W. Reynolds Endowed Scholarship in Electrical Engineering</span><span class="award-org">University of Michigan</span><span class="award-note">Awarded on academic excellence to undergraduates majoring in electrical engineering.</span>    </span>
+  </li>  <li>
+    <span class="award-year">2022–2025</span>
+    <span class="award-body">
+      <span class="award-name">University Honors, Dean&#39;s List, and James B. Angell Scholar (2025)</span><span class="award-org">University of Michigan</span>    </span>
+  </li></ul>
+</article>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; 2026 Yang Lan · Built with a small Python script. Source on GitHub.</p>
+  <p class="updated">Last updated August 2026</p>
+</footer>
+<script>
+document.getElementById("theme-toggle").addEventListener("click", function () {
+  var root = document.documentElement;
+  var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+  root.setAttribute("data-theme", next);
+  try { localStorage.setItem("theme", next); } catch (e) {}
+});
+</script>
+</body>
+</html>

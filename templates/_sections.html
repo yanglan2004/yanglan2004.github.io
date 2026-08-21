@@ -1,0 +1,84 @@
+{# 三个数据区块的公共标记：首页和各自的独立页面都用这里的宏，只维护一份 #}
+
+{% macro publications(groups) -%}
+{%- for year, items in groups %}
+<h2 class="year">{{ year }}</h2>
+<ol class="pub-list">
+  {%- for p in items %}
+  <li class="pub{% if p.image %} has-thumb{% endif %}">
+    {%- if p.image %}
+    <a class="pub-thumb" href="{{ p.image }}" aria-label="Figure for: {{ p.title }}">
+      <img src="{{ p.image }}" alt="{{ p.image_alt or p.title }}" loading="lazy">
+    </a>
+    {%- endif %}
+    <div class="pub-body">
+      <div class="pub-title">{{ p.title }}</div>
+      <div class="pub-authors">{{ p.authors_html|safe }}</div>
+      <div class="pub-venue">
+        <em>{{ p.venue }}</em>{% if p.type %}<span class="tag tag-{{ p.type }}">{{ p.type }}</span>{% endif %}
+      </div>
+      {%- if p.note %}<div class="pub-note">{{ p.note }}</div>{% endif %}
+      {%- if p.shown_links %}
+      <div class="pub-links">
+        {%- for l in p.shown_links %}<a href="{{ l.url }}">{{ l.name }}</a>{% endfor %}
+      </div>
+      {%- endif %}
+    </div>
+  </li>
+  {%- endfor %}
+</ol>
+{%- endfor %}
+{%- if not groups %}<p class="muted">Nothing here yet.</p>{% endif %}
+{%- endmacro %}
+
+
+{% macro talks(groups) -%}
+{%- for year, items in groups %}
+<h2 class="year">{{ year }}</h2>
+<ol class="pub-list">
+  {%- for t in items %}
+  <li class="pub{% if t.image %} has-thumb{% endif %}">
+    {%- if t.image %}
+    <a class="pub-thumb" href="{{ t.image }}" aria-label="Figure for: {{ t.title }}">
+      <img src="{{ t.image }}" alt="{{ t.image_alt or t.title }}" loading="lazy">
+    </a>
+    {%- endif %}
+    <div class="pub-body">
+      <div class="pub-title">{{ t.title }}</div>
+      <div class="pub-venue">
+        <em>{{ t.event }}</em>{% if t.location %}, {{ t.location }}{% endif %}{% if t.date %} · {{ t.date }}{% endif %}
+        {%- if t.type %}<span class="tag tag-{{ t.type }}">{{ t.type }}</span>{% endif %}
+      </div>
+      {%- if t.note %}<div class="pub-note">{{ t.note }}</div>{% endif %}
+      {%- if t.shown_links %}
+      <div class="pub-links">
+        {%- for l in t.shown_links %}<a href="{{ l.url }}">{{ l.name }}</a>{% endfor %}
+      </div>
+      {%- endif %}
+    </div>
+  </li>
+  {%- endfor %}
+</ol>
+{%- endfor %}
+{%- if not groups %}<p class="muted">Nothing here yet.</p>{% endif %}
+{%- endmacro %}
+
+
+{% macro awards(items) -%}
+{%- if items %}
+<ul class="award-list">
+  {%- for a in items %}
+  <li>
+    <span class="award-year">{{ a.year_display or a.year }}</span>
+    <span class="award-body">
+      <span class="award-name">{%- if a.url %}<a href="{{ a.url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}</span>
+      {%- if a.org %}<span class="award-org">{{ a.org }}</span>{% endif %}
+      {%- if a.note %}<span class="award-note">{{ a.note }}</span>{% endif %}
+    </span>
+  </li>
+  {%- endfor %}
+</ul>
+{%- else %}
+<p class="muted">Nothing here yet.</p>
+{%- endif %}
+{%- endmacro %}
