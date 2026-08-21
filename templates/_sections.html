@@ -1,4 +1,5 @@
-{# 三个数据区块的公共标记：首页和各自的独立页面都用这里的宏，只维护一份 #}
+{# Shared markup for the three data-driven sections. The home page and the
+   standalone pages both call these macros, so the markup lives in one place. #}
 
 {% macro publications(groups) -%}
 {%- for year, items in groups %}

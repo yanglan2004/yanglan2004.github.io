@@ -183,7 +183,7 @@ def build() -> None:
     today = dt.date.today()
     env.globals.update(
         data=data,
-        asset_v=hashlib.sha256(css).hexdigest()[:8],   # 改了 CSS 就换指纹，绕过浏览器缓存
+        asset_v=hashlib.sha256(css).hexdigest()[:8],   # cache-busting fingerprint for style.css
         site=site,
         build_year=today.year,
         build_date=today.strftime("%B %Y"),

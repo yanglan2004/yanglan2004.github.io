@@ -3,8 +3,8 @@ title: "CV"
 math: true
 ---
 
-<!-- 想直接挂 PDF：把 CV.pdf 丢进 assets/，再把 site.yaml 里 "CV (PDF)" 的 url
-     填成 /assets/CV.pdf。这一页保留做在线简版。 -->
+<!-- To link a PDF: drop CV.pdf into assets/ and set the "CV (PDF)" url in
+     site.yaml to /assets/CV.pdf. This page stays as the short online version. -->
 
 ## Education
 
@@ -14,8 +14,8 @@ math: true
 **Bachelor of Electrical Engineering** — University of Michigan, Ann Arbor, 2022 – Dec 2025
 : GPA 4.0/4.0, completed in 3.5 years. University Honors and Dean's List, 2022–2025;
   James B. Angell Scholar; EECS Outstanding Research Award, 2024–25.
-  <!-- TODO 待确认起始时间：CV 上写的是 "Dec 2022 — Dec 2025"，但那样只有 3 年，
-       和 "3.5 年读完" 对不上。如果是 2022 年秋入学，CV 那行也该改成 Sep/Aug 2022。 -->
+  <!-- TODO: confirm the start date. The PDF CV says "Dec 2022", which is only
+       three years and conflicts with "completed in 3.5 years". -->
 ## Research experience
 
 All in **Prof. Di Liang's LSIP group**, University of Michigan, Ann Arbor.

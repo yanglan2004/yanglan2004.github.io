@@ -10,7 +10,7 @@
 <meta property="og:description" content="{{ page.description or site.description }}">
 <meta property="og:type" content="website">
 <script>
-// 在首次绘制前定好主题，避免深色下闪一下白屏
+// Set the theme before first paint so dark mode does not flash white
 (function () {
   var saved = null;
   try { saved = localStorage.getItem("theme"); } catch (e) {}

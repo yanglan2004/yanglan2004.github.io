@@ -16,8 +16,8 @@
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", "PingFang SC",
           "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
   --mono: "SF Mono", "JetBrains Mono", Menlo, Consolas, "Liberation Mono", monospace;
-  --measure: 56rem;    /* 全站统一容器宽度：页眉、首屏、正文、列表、页脚都用它 */
-  --longform: 44rem;   /* 唯一的例外：博客正文，长文行长要短一些才好读 */
+  --measure: 56rem;    /* one container width for header, hero, prose, lists, footer */
+  --longform: 44rem;   /* the one exception: blog posts, where shorter lines read better */
 }
 
 :root[data-theme="dark"] {
@@ -31,7 +31,7 @@
   --card:      #171a1d;
 }
 
-/* 没有手动选过、且系统是深色时也走深色 */
+/* No explicit choice made and the OS prefers dark */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
   --bg:        #0f1113;
@@ -54,7 +54,7 @@ body {
   background: var(--bg);
   color: var(--fg);
   font-family: var(--sans);
-  font-size: .95rem;   /* = 15.2px，与 News 条目同一字号 */
+  font-size: .95rem;   /* 15.2px; News entries inherit the same size */
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
 }
@@ -130,7 +130,7 @@ main {
 }
 
 .hero-main { display: flex; gap: 1.5rem; align-items: flex-start; }
-.hero-text { min-width: 0; }   /* 允许收缩到内容宽度以下，否则文字会溢出到右栏 */
+.hero-text { min-width: 0; }   /* allow shrinking below content width, else it overflows */
 
 .hero-interests h2 {
   font-size: .82rem;
@@ -180,7 +180,7 @@ main {
 .hero .meta { margin: 0 0 .7rem; color: var(--muted); font-size: .93rem; }
 
 .links { margin: 0; font-size: .93rem; line-height: 1.9; }
-.links a { white-space: nowrap; }      /* 别把 "Google Scholar" 折成两行 */
+.links a { white-space: nowrap; }      /* keep "Google Scholar" on one line */
 .links .sep { color: var(--faint); margin: 0 .15rem; }
 
 /* --- prose ---------------------------------------------------------------- */
@@ -423,7 +423,7 @@ pre code { background: none; border: none; padding: 0; }
 :root[data-theme="dark"] .tag-post-deadline { color: #0d1a1a; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .tag-post-deadline { color: #0d1a1a; } }
 
-/* --- 明暗切换按钮 --------------------------------------------------------- */
+/* --- Light/dark toggle ---------------------------------------------------- */
 
 .theme-toggle {
   background: none;
@@ -446,12 +446,12 @@ pre code { background: none; border: none; padding: 0; }
 }
 @media print { .theme-toggle { display: none; } }
 
-/* --- publication / talk 缩略图 -------------------------------------------- */
+/* --- Publication and talk thumbnails -------------------------------------- */
 
 .pub.has-thumb { display: flex; gap: 1.1rem; align-items: flex-start; }
 .pub-body { min-width: 0; }
 
-/* 固定宽度、高度随图，图铺满卡片：宽度一致，不留白边 */
+/* Fixed width, natural height: every thumbnail fills its card, no letterboxing */
 .pub-thumb {
   flex: none;
   width: 168px;
@@ -470,7 +470,7 @@ pre code { background: none; border: none; padding: 0; }
   .pub-thumb { width: 100%; max-width: 260px; }
 }
 
-/* --- 正文配图 ------------------------------------------------------------- */
+/* --- Figures inside prose ------------------------------------------------- */
 
 .prose figure { margin: 1.6rem 0; }
 .prose figure img {
@@ -487,7 +487,7 @@ pre code { background: none; border: none; padding: 0; }
   line-height: 1.5;
 }
 
-/* --- 定义列表（CV 页的 学历 / 经历 条目） -------------------------------- */
+/* --- Definition lists (education and experience entries on the CV page) ---- */
 
 .prose dl { margin: 0 0 1.1rem; }
 .prose dt { margin-top: 1.35rem; }
@@ -500,7 +500,7 @@ pre code { background: none; border: none; padding: 0; }
 .prose dd strong { color: var(--fg); }
 .prose dd + dd { margin-top: .35rem; }
 
-/* --- 首页里的 Publications / Talks / Awards 区块 -------------------------- */
+/* --- Publications / Talks / Awards sections on the home page -------------- */
 
 .home-section { margin-top: 2.8rem; }
 .home-section .section-head {
@@ -517,7 +517,7 @@ pre code { background: none; border: none; padding: 0; }
 .home-section .section-head a:hover { color: var(--accent); text-decoration: none; }
 .home-section h2.year { margin-top: 1.2rem; }
 
-/* --- About 正文 + 右侧器件图 --------------------------------------------- */
+/* --- About text with the device figure alongside -------------------------- */
 
 .about.has-figure {
   display: grid;

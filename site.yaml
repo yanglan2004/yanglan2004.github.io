@@ -1,35 +1,36 @@
 # ---------------------------------------------------------------------------
-# 站点配置：日常维护基本只改这个文件 + content/*.md + posts/*.md
-# 改完运行:  python build.py --serve
+# Site configuration. Day-to-day edits happen here, plus content/*.md and posts/*.md.
+# After editing, run:  python build.py --serve
 # ---------------------------------------------------------------------------
 
-# --- 身份信息 ---------------------------------------------------------------
+# --- Identity ---------------------------------------------------------------
 name: "Yang Lan"
-name_cn: ""                       # 想显示中文名就填，留空则不显示
+name_cn: ""                       # optional second-script name; leave empty to hide
 tagline: "PhD Student, ECE, University of Michigan"
-affiliation: ""                   # 留空则不显示这一行
+affiliation: ""                   # leave empty to hide this line
 location: "Ann Arbor, MI, USA"
 email: "yanglan@umich.edu"
 photo: "/assets/profile.jpg"
 description: "Yang Lan — PhD student in the LSIP group at the University of Michigan, working on thin-film lithium tantalate electro-optic modulators."
 lang: "en"
-default_theme: "dark"             # dark / light / auto（auto = 跟随访客系统设置）
+default_theme: "dark"             # dark / light / auto (auto follows the visitor OS setting)
 url: "https://yanglan2004.github.io"
 
-# --- 外部链接：url 留空的条目不会显示 -----------------------------------------
+# --- External links: entries with an empty url are not rendered ---------------
 links:
   - {name: "yanglan@umich.edu", url: "mailto:yanglan@umich.edu"}
   - {name: "Google Scholar", url: "https://scholar.google.com/citations?user=UyqXC0cAAAAJ&hl=en"}
   - {name: "GitHub",         url: "https://github.com/yanglan2004"}
   - {name: "LinkedIn",       url: "https://www.linkedin.com/in/yanglan2004"}
   - {name: "ORCID",          url: ""}       # TODO
-  - {name: "CV (PDF)",       url: ""}       # 把 CV.pdf 放进 assets/ 后填 /assets/CV.pdf
+  - {name: "CV (PDF)",       url: ""}       # put CV.pdf in assets/ and use /assets/CV.pdf
 
-# --- 首屏横幅图（透明底最好，会直接浮在页面背景上）；留空则不显示 ----------
+# --- Figure beside the About text. A transparent PNG/WebP sits directly on the
+#     page background, which works well in dark mode. Leave empty to hide. -----
 hero_banner: "/assets/hero-device.webp"
 hero_banner_alt: "3D rendering of a thin-film lithium tantalate Mach-Zehnder modulator: RF drive entering the travelling-wave electrodes and a modulated eye diagram at the output"
 
-# --- 首屏右栏的研究方向：短名词短语，别写长句，一行放不下就换行了 -----------
+# --- Right-hand column of the header. Short noun phrases work best ------------
 research_interests:
   - "Integrated Electro-Optic Photonics on Thin-Film Lithium Tantalate / Niobate"
   - "High-Speed, Low-Voltage Electro-Optic Modulators"
@@ -38,7 +39,7 @@ research_interests:
   - "Microwave Photonics for 6G and ISAC"
   - "AI for Photonics and Photonics for AI"
 
-# --- 导航栏 -----------------------------------------------------------------
+# --- Navigation ---------------------------------------------------------------
 nav:
   - {title: "About",        url: "/"}
   - {title: "Publications", url: "/publications.html"}
@@ -47,10 +48,10 @@ nav:
   - {title: "Blog",         url: "/blog/"}
   - {title: "CV",           url: "/cv.html"}
 
-# --- 首页 News：最新的放最上面，多于 news_limit 条的会自动折叠 ------------------
+# --- News, newest first. Anything past news_limit collapses into a details block
 news_limit: 5
 news:
-  - date: "2026-08"    # TODO: 改成实际公布的月份
+  - date: "2026-08"    # TODO: use the month the result was announced
     text: "Our project **HERO-6G** won a **[2026 Qualcomm Innovation Fellowship](https://www.qualcomm.com/research/university-relations/innovation-fellowship/2026-north-america)** (North America), one of 16 teams selected from 392, with Jinze Shi."
   - date: "2026-03"
     text: "Our C-band TFLT modulator ($V_\\pi$ = 1.35 V, >110 GHz bandwidth, 768 (536) Gbit/s line (net)) was selected as an **OFC 2026 post-deadline paper** (Th4A.2)."
@@ -59,8 +60,9 @@ news:
   - date: "2026-01"
     text: "Started my PhD in the **LSIP** group, ECE, University of Michigan, advised by Prof. Di Liang."
 
-# --- 论文列表：按 year 从新到旧排 ---------------------------------------------
-# authors 里用 **你的名字** 会自动加粗；type: journal / conference / preprint
+# --- Publications, grouped by year, newest first ------------------------------
+# Wrap your own name in **...** to bold it. type: journal / conference / preprint /
+# post-deadline. image / image_alt are optional.
 publications:
   - title: "C-Band 110-GHz-Bandwidth Thin-Film Lithium Tantalate Modulator Enabling 768 (536) Gbit/s Line (Net) Data Rates"
     authors: "Mengyue Xu†, **Yang Lan**†, Di Che†, Jinze Shi, and Di Liang"
@@ -86,11 +88,11 @@ publications:
       - {name: "IEEE Xplore", url: "https://ieeexplore.ieee.org/document/11525099"}
       - {name: "PDF",         url: ""}       # TODO
 
-# --- 报告 / 会议演讲：type: invited / contributed / poster ---------------------
+# --- Talks. type: invited / contributed / poster ------------------------------
 talks:
   - title: "Sub-V-driven 110-GHz O-band Electro-optic Modulator on Thin-film Lithium Tantalate"
     event: "OFC 2026, paper W1A.4"
-    location: "Los Angeles, CA, USA"    # 按合影里的洛杉矶会展中心判断，请确认。（Th4A.2 由 Dr. Mengyue Xu 报告，故不列在这一页）
+    location: "Los Angeles, CA, USA"    # Th4A.2 was presented by Dr. Mengyue Xu, so it is not listed here
     date: "March 19, 2026, 09:00–09:15"
     year: 2026
     type: "contributed"
@@ -101,7 +103,7 @@ talks:
 
   - title: "Broadband Non-Resonant Electro-Optic Frequency Combs based on Thin-Film Lithium Tantalate"
     event: "FiO/LS Symposium on Undergraduate Research"
-    location: ""                        # TODO: 补会场城市
+    location: ""                        # TODO: conference city
     date: "2025"
     year: 2025
     type: "contributed"
@@ -117,13 +119,13 @@ talks:
     note: "Oral presentation. Advised by M. Xu and D. Liang."
     links: []
 
-# --- 奖项 / 荣誉 -------------------------------------------------------------
+# --- Awards and honours -------------------------------------------------------
 awards:
   - name: "Qualcomm Innovation Fellowship (QIF), North America"
     org: "Qualcomm"
     year: 2026
     url: "https://www.qualcomm.com/research/university-relations/innovation-fellowship/2026-north-america"
-    # 已确认是 winner（CV 上的 "Finalist" 是入围阶段写的，CV 该更新）
+    # Confirmed winner. The "Finalist" line in the PDF CV is from the shortlist stage.
     note: "One of 16 winning teams out of 392. With Jinze Shi. Project: Heterogeneous Electro-optic RF-Optical Front-End for 6G (HERO-6G)."
 
   - name: "CRA Outstanding Undergraduate Researcher Award — Honorable Mention"

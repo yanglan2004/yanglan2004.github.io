@@ -10,14 +10,14 @@
 <meta property="og:description" content="Yang Lan — PhD student in the LSIP group at the University of Michigan, working on thin-film lithium tantalate electro-optic modulators.">
 <meta property="og:type" content="website">
 <script>
-// 在首次绘制前定好主题，避免深色下闪一下白屏
+// Set the theme before first paint so dark mode does not flash white
 (function () {
   var saved = null;
   try { saved = localStorage.getItem("theme"); } catch (e) {}
   document.documentElement.setAttribute("data-theme", saved || "dark");
 })();
 </script>
-<link rel="stylesheet" href="/assets/style.css?v=37b43863">
+<link rel="stylesheet" href="/assets/style.css?v=be3fb038">
 <link rel="icon" href="/assets/favicon.svg"><script>
 window.MathJax = {tex: {inlineMath: [['$', '$'], ['\\(', '\\)']]}, options: {skipHtmlTags: ['script','noscript','style','textarea','pre']}};
 </script>
@@ -36,8 +36,8 @@ window.MathJax = {tex: {inlineMath: [['$', '$'], ['\\(', '\\)']]}, options: {ski
 <main id="main">
 <article class="prose">
   <h1>CV</h1>
-  <!-- 想直接挂 PDF：把 CV.pdf 丢进 assets/，再把 site.yaml 里 "CV (PDF)" 的 url
-     填成 /assets/CV.pdf。这一页保留做在线简版。 -->
+  <!-- To link a PDF: drop CV.pdf into assets/ and set the "CV (PDF)" url in
+     site.yaml to /assets/CV.pdf. This page stays as the short online version. -->
 
 <h2 id="education">Education</h2>
 <dl>
@@ -46,8 +46,8 @@ window.MathJax = {tex: {inlineMath: [['$', '$'], ['\\(', '\\)']]}, options: {ski
 <dt><strong>Bachelor of Electrical Engineering</strong> — University of Michigan, Ann Arbor, 2022 – Dec 2025</dt>
 <dd>GPA 4.0/4.0, completed in 3.5 years. University Honors and Dean&rsquo;s List, 2022–2025;
   James B. Angell Scholar; EECS Outstanding Research Award, 2024–25.
-  <!-- TODO 待确认起始时间：CV 上写的是 "Dec 2022 — Dec 2025"，但那样只有 3 年，
-       和 "3.5 年读完" 对不上。如果是 2022 年秋入学，CV 那行也该改成 Sep/Aug 2022。 --></dd>
+  <!-- TODO: confirm the start date. The PDF CV says "Dec 2022", which is only
+       three years and conflicts with "completed in 3.5 years". --></dd>
 </dl>
 <h2 id="research-experience">Research experience</h2>
 <p>All in <strong>Prof. Di Liang&rsquo;s LSIP group</strong>, University of Michigan, Ann Arbor.</p>
