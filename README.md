@@ -60,13 +60,10 @@ draft: true     # 加上就不发布，写到一半可以留着
 ## 首次部署到 GitHub Pages
 
 1. 在 GitHub 新建仓库，名字必须正好是 **`yanglan2004.github.io`**（public，不要勾 README）。
-2. 本地：
+2. 本地（仓库已经初始化并提交过了，直接接远端）：
 
    ```bash
    cd ~/Desktop/personal-site
-   git init -b main
-   git add .
-   git commit -m "Initial site"
    git remote add origin https://github.com/yanglan2004/yanglan2004.github.io.git
    git push -u origin main
    ```
@@ -74,7 +71,6 @@ draft: true     # 加上就不发布，写到一半可以留着
 3. 仓库页 → **Settings → Pages** → Source 选 `Deploy from a branch`，
    Branch 选 `main`，文件夹选 **`/docs`** → Save。
 4. 一两分钟后访问 `https://yanglan2004.github.io`。
-5. 回来把 `site.yaml` 里的 `url:` 改成这个真实地址（RSS 用），重新构建再推一次。
 
 以后每次更新：
 
