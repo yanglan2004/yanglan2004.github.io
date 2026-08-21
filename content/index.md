@@ -14,7 +14,7 @@ I design, fabricate, and characterise high-speed electro-optic modulators on
 thin-film lithium tantalate (TFLT). At OFC 2026 we reported two of them, both of
 which I co-first authored: an O-band device driven below 1 V with 110 GHz
 bandwidth, and a post-deadline C-band device with $V_\pi = 1.35$ V, >110 GHz
-bandwidth, and a record 768 (536) Gbit/s line (net) data rate.
+bandwidth, and a **record 768 (536) Gbit/s line (net) data rate**.
 
 I am currently extending that platform toward microwave photonics: with Jinze
 Shi, I am developing *HERO-6G*, a heterogeneous electro-optic RF–optical
