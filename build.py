@@ -225,10 +225,11 @@ def build() -> None:
         data[stem] = {"entries": entry_items, "groups": entry_groups}
 
     today = dt.date.today()
-    shown_links = [l for l in (site.get("links") or []) if l.get("url")]
+    all_links = [l for l in (site.get("links") or []) if l.get("url")]
+    shown_links = [l for l in all_links if not l.get("hidden")]
     env.globals.update(
         data=data,
-        person_ld=build_person_ld(site, shown_links),
+        person_ld=build_person_ld(site, all_links),
         asset_v=hashlib.sha256(css).hexdigest()[:8],   # cache-busting fingerprint for style.css
         site=site,
         build_year=today.year,

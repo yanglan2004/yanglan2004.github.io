@@ -20,7 +20,7 @@ url: "https://yanglan2004.github.io"
 links:
   - {name: "yanglan@umich.edu", url: "mailto:yanglan@umich.edu"}
   - {name: "Google Scholar", url: "https://scholar.google.com/citations?user=UyqXC0cAAAAJ&hl=en"}
-  - {name: "GitHub",         url: "https://github.com/yanglan2004"}
+  - {name: "GitHub",         url: "https://github.com/yanglan2004", hidden: true}   # kept for schema.org sameAs, not shown on the page
   - {name: "LinkedIn",       url: "https://www.linkedin.com/in/yanglan2004"}
   - {name: "ORCID",          url: ""}       # TODO
   - {name: "CV (PDF)",       url: ""}       # put CV.pdf in assets/ and use /assets/CV.pdf
