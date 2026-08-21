@@ -6,8 +6,9 @@ math: true
 I am a PhD student in Electrical and Computer Engineering at the **University of
 Michigan**, where I have been part of the
 [Large-scale Integrated Photonics (LSIP)](https://lsip.engin.umich.edu/) group
-since February 2024, first as an undergraduate researcher, working with
-[Prof. Di Liang](https://lsip.engin.umich.edu/) and [Dr. Mengyue Xu](https://mengyuexu95.github.io/).
+since February 2024, first as an undergraduate researcher.
+Advisor: [Prof. Di Liang](https://lsip.engin.umich.edu/);
+Research Mentor: [Dr. Mengyue Xu](https://mengyuexu95.github.io/).
 I am a recipient of the **2026 Qualcomm Innovation Fellowship**.
 
 I design, fabricate, and characterise high-speed electro-optic modulators on
