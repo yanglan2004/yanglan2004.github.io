@@ -6,7 +6,7 @@
 <h2 class="year">{{ year }}</h2>
 <ol class="pub-list">
   {%- for p in items %}
-  <li class="pub{% if p.image %} has-thumb{% endif %}">
+  <li class="pub{% if p.image or p.image_end %} has-thumb{% endif %}">
     {%- if p.image %}
     <a class="pub-thumb" href="{{ p.image }}" aria-label="Figure for: {{ p.title }}">
       <img src="{{ p.image }}" alt="{{ p.image_alt or p.title }}" loading="lazy">
@@ -25,6 +25,11 @@
       </div>
       {%- endif %}
     </div>
+    {%- if p.image_end %}
+    <a class="pub-thumb pub-thumb-end" href="{{ p.image_end }}" aria-label="Photo for: {{ p.title }}">
+      <img src="{{ p.image_end }}" alt="{{ p.image_end_alt or p.title }}" loading="lazy">
+    </a>
+    {%- endif %}
   </li>
   {%- endfor %}
 </ol>
@@ -38,7 +43,7 @@
 <h2 class="year">{{ year }}</h2>
 <ol class="pub-list">
   {%- for t in items %}
-  <li class="pub{% if t.image %} has-thumb{% endif %}">
+  <li class="pub{% if t.image or t.image_end %} has-thumb{% endif %}">
     {%- if t.image %}
     <a class="pub-thumb" href="{{ t.image }}" aria-label="Figure for: {{ t.title }}">
       <img src="{{ t.image }}" alt="{{ t.image_alt or t.title }}" loading="lazy">
@@ -57,6 +62,11 @@
       </div>
       {%- endif %}
     </div>
+    {%- if t.image_end %}
+    <a class="pub-thumb pub-thumb-end" href="{{ t.image_end }}" aria-label="Photo for: {{ t.title }}">
+      <img src="{{ t.image_end }}" alt="{{ t.image_end_alt or t.title }}" loading="lazy">
+    </a>
+    {%- endif %}
   </li>
   {%- endfor %}
 </ol>

@@ -464,11 +464,12 @@ pre code { background: none; border: none; padding: 0; }
   line-height: 0;
 }
 .pub-thumb:hover { border-color: var(--accent); }
+.pub-thumb-end { margin-left: auto; width: 200px; }
 .pub-thumb img { width: 100%; height: auto; display: block; }
 
 @media (max-width: 620px) {
   .pub.has-thumb { flex-direction: column; gap: .7rem; }
-  .pub-thumb { width: 100%; max-width: 260px; }
+  .pub-thumb, .pub-thumb-end { width: 100%; max-width: 260px; margin-left: 0; }
 }
 
 /* --- Figures inside prose ------------------------------------------------- */

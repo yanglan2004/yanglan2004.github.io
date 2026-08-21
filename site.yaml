@@ -98,7 +98,9 @@ talks:
     year: 2026
     type: "contributed"
     image: "/assets/chip-under-test.jpg"
-    image_alt: "The fabricated TFLT modulator under test: a GSG probe on the gold travelling-wave electrodes, with fibres coupled at both facets"
+    image_alt: "The fabricated TFLT modulator under test: a GSG probe on the gold traveling-wave electrodes, with fibers coupled at both facets"
+    image_end: "/assets/ofc2026-talk.jpg"
+    image_end_alt: "Presenting paper W1A.4 at OFC 2026"
     links:
       - {name: "Slides", url: ""}         # TODO
 
