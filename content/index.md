@@ -9,7 +9,8 @@ the
 since February 2024, first as an undergraduate researcher.
 Advisor: [Prof. Di Liang](https://lsip.engin.umich.edu/);
 Research Mentor: [Dr. Mengyue Xu](https://mengyuexu95.github.io/).
-I am a recipient of the **2026 Qualcomm Innovation Fellowship**.
+I am a recipient of the
+[**2026 Qualcomm Innovation Fellowship**](https://www.qualcomm.com/research/university-relations/innovation-fellowship/2026-north-america).
 
 I conduct end-to-end research on high-bandwidth, energy-efficient integrated
 photonic hardware for next-generation AI data-center optical interconnects,
