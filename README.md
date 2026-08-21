@@ -23,6 +23,7 @@ $PY build.py              # build only
 | `posts/`     | blog posts, named `YYYY-MM-DD-slug.md`                                        |
 | `assets/`    | stylesheet, images, favicon, CV PDF — copied verbatim to `docs/assets/`        |
 | `templates/` | Jinja templates; `_sections.html` holds the macros shared by the home page and the standalone pages |
+| `static/`    | copied verbatim to the **site root** (search-engine verification files, etc.)  |
 | `docs/`      | **generated — do not edit**; deleted and rebuilt on every run                  |
 
 ## Adding a blog post

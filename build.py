@@ -309,6 +309,17 @@ def build() -> None:
     if (ROOT / "CNAME").exists():
         shutil.copy(ROOT / "CNAME", OUT / "CNAME")
 
+    # static/ is copied to the site root as-is: search-engine verification files,
+    # anything that must live at a fixed top-level path.
+    if (ROOT / "static").is_dir():
+        for item in (ROOT / "static").iterdir():
+            if item.name.startswith("."):
+                continue
+            if item.is_dir():
+                shutil.copytree(item, OUT / item.name)
+            else:
+                shutil.copy(item, OUT / item.name)
+
     missing = set()
     for html_file in OUT.rglob("*.html"):
         for src in re.findall(r'<img[^>]+src="(/assets/[^"]+)"', html_file.read_text(encoding="utf-8")):
