@@ -106,7 +106,7 @@ a:hover { text-decoration: underline; text-underline-offset: 2px; }
 main {
   max-width: var(--measure);
   margin: 0 auto;
-  padding: 2.5rem 1.25rem 1rem;
+  padding: 1.5rem 1.25rem 1rem;
 }
 
 .site-footer {
@@ -276,6 +276,7 @@ pre code { background: none; border: none; padding: 0; }
 
 /* --- news ----------------------------------------------------------------- */
 
+.news { margin-top: 2.6rem; }
 .news h2 { font-size: 1.16rem; margin: 0 0 .8rem; }
 .news-list { list-style: none; margin: 0; padding: 0; }
 .news-list li {
