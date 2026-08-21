@@ -276,7 +276,7 @@ pre code { background: none; border: none; padding: 0; }
 
 /* --- news ----------------------------------------------------------------- */
 
-.news { margin-top: 1.8rem; }
+.news { margin-top: .6rem; }   /* the paragraph above already carries its own bottom margin */
 .news h2 { font-size: 1.16rem; margin: 0 0 .8rem; }
 .news-list { list-style: none; margin: 0; padding: 0; }
 .news-list li {
