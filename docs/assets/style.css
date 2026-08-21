@@ -126,7 +126,7 @@ main {
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
   gap: 1.6rem 2.2rem;
   align-items: start;
-  margin-bottom: 2.6rem;
+  margin-bottom: 1.4rem;
 }
 
 .hero-main { display: flex; gap: 1.5rem; align-items: flex-start; }
