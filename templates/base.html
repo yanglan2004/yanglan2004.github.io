@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if page.title and not page.is_home %}{{ page.title }} · {{ site.name }}{% else %}{{ site.name }}{% if site.tagline %} · {{ site.tagline }}{% endif %}{% endif %}</title>
+<title>{% if page.title and not page.is_home %}{{ page.title }} · {{ site.name }}{% else %}{{ site.browser_title or site.name }}{% endif %}</title>
 <meta name="description" content="{{ page.description or site.description }}">
 <meta name="author" content="{{ site.name }}">
 {%- set base = site.url|default('', true)|trim('/') %}

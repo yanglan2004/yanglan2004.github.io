@@ -7,6 +7,7 @@
 name: "Yang Lan"
 name_cn: ""                       # optional second-script name; leave empty to hide
 tagline: "PhD Student, ECE, University of Michigan"
+browser_title: "Yang Lan | Integrated Photonics | Optical Communications"   # browser tab / search-result title for the home page
 affiliation: ""                   # leave empty to hide this line
 location: "Ann Arbor, MI, USA"
 email: "yanglan@umich.edu"
