@@ -276,7 +276,7 @@ pre code { background: none; border: none; padding: 0; }
 
 /* --- news ----------------------------------------------------------------- */
 
-.news { margin-top: 2.6rem; }
+.news { margin-top: 1.8rem; }
 .news h2 { font-size: 1.16rem; margin: 0 0 .8rem; }
 .news-list { list-style: none; margin: 0; padding: 0; }
 .news-list li {
@@ -503,7 +503,7 @@ pre code { background: none; border: none; padding: 0; }
 
 /* --- Publications / Talks / Awards sections on the home page -------------- */
 
-.home-section { margin-top: 2.8rem; }
+.home-section { margin-top: 1.8rem; }
 .home-section .section-head {
   font-size: 1.16rem;
   margin: 0 0 .3rem;
