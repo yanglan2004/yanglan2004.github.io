@@ -2,31 +2,31 @@
   <defs>
     <clipPath id="tileClip"><rect width="64" height="64" rx="14"/></clipPath>
     <linearGradient id="tile" x1="0" y1="0" x2="0.4" y2="1">
-      <stop offset="0" stop-color="#13272a"/>
-      <stop offset="1" stop-color="#08110f"/>
+      <stop offset="0" stop-color="#16232e"/>
+      <stop offset="1" stop-color="#080e14"/>
     </linearGradient>
-    <linearGradient id="ink" x1="0.1" y1="0" x2="0.9" y2="1">
-      <stop offset="0"    stop-color="#bffdf3"/>
-      <stop offset="0.45" stop-color="#6fd8ce"/>
-      <stop offset="1"    stop-color="#279a92"/>
+    <!-- userSpaceOnUse: a purely vertical stroke has a zero-width bounding box, and an
+         objectBoundingBox gradient would make it disappear entirely. -->
+    <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="14" y1="16" x2="52" y2="50">
+      <stop offset="0"   stop-color="#ffe6a3"/>
+      <stop offset="0.5" stop-color="#f2c451"/>
+      <stop offset="1"   stop-color="#c98f22"/>
     </linearGradient>
     <radialGradient id="flare" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0"   stop-color="#ffffff" stop-opacity="0.85"/>
-      <stop offset="0.4" stop-color="#9ff3e8" stop-opacity="0.32"/>
-      <stop offset="1"   stop-color="#5fc8c0" stop-opacity="0"/>
+      <stop offset="0"   stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="0.4" stop-color="#6fb6f5" stop-opacity="0.45"/>
+      <stop offset="1"   stop-color="#3b8ee0" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
   <g clip-path="url(#tileClip)">
     <rect width="64" height="64" fill="url(#tile)"/>
-
     <g fill="none" stroke="url(#ink)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M15 18 L23 30 L31 18"/>   <!-- Y arms -->
-      <path d="M23 30 L23 46"/>          <!-- Y stem -->
+      <path d="M15 18 L23 30 L23 46"/>   <!-- Y: left arm continuing into the stem -->
+      <path d="M31 18 L23 30"/>          <!-- Y: right arm -->
       <path d="M40 18 L40 46 L49 46"/>   <!-- L -->
     </g>
-
-    <circle cx="49" cy="46" r="6.5" fill="url(#flare)"/>
-    <circle cx="49" cy="46" r="2" fill="#ffffff"/>
+    <circle cx="49" cy="46" r="7" fill="url(#flare)"/>
+    <circle cx="49" cy="46" r="2.1" fill="#eaf6ff"/>
   </g>
 </svg>
