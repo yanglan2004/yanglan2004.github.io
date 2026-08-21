@@ -37,8 +37,8 @@ It felt very fitting to watch one chapter close and another open at the same
 conference.
 
 <figure>
-  <img src="/assets/ofc2026-venue.jpg" alt="Outside the OFC 2026 convention centre with Dr. Mengyue Xu and Prof. Di Liang" loading="lazy">
-  <figcaption>Outside the convention centre, with Dr. Mengyue Xu and Prof. Di Liang.</figcaption>
+  <img src="/assets/ofc2026-venue.jpg" alt="Outside the OFC 2026 convention center with Dr. Mengyue Xu and Prof. Di Liang" loading="lazy">
+  <figcaption>Outside the convention center, with Dr. Mengyue Xu and Prof. Di Liang.</figcaption>
 </figure>
 
 I would like to sincerely thank **Dr. Mengyue Xu** for her guidance, patience,

@@ -24,7 +24,7 @@ All in **Prof. Di Liang's LSIP group**, University of Michigan, Ann Arbor.
 : Joint supervision with Dr. Mengyue Xu. End-to-end design and fabrication of monolithic
   TFLT/TFLN devices (EBL, etching, lift-off), reaching **< 0.2 dB/cm** propagation loss and
   intrinsic **Q > 600,000**. O-band MZMs with a record-high bandwidth/$V_\pi^2$ metric:
-  **3-dB bandwidth > 110 GHz at $V_\pi$ = 1 V**, with the RF characterisation to 110 GHz
+  **3-dB bandwidth > 110 GHz at $V_\pi$ = 1 V**, with the RF characterization to 110 GHz
   carried out independently on a VNA. With Nokia Bell Labs, validated the platform in
   high-speed transmission at **768 (536) Gbit/s** line (net) using PAM4/6/8 and PS-PAM16.
 
@@ -40,11 +40,11 @@ All in **Prof. Di Liang's LSIP group**, University of Michigan, Ann Arbor.
 
 **On-chip MDM and CWDM devices** — Oct 2024 – present
 : A 1×4 CWDM structure on the **AIM Photonics** silicon platform as part of new PDK
-  development, a broadband 3 dB add–drop coupler with fabrication-tolerance optimisation,
+  development, a broadband 3 dB add–drop coupler with fabrication-tolerance optimization,
   and a 1×4 mode-division-multiplexing structure on SiN.
 
 **Loop mirrors for an ultralow-noise widely tunable laser** — Feb 2024 – Sept 2024
-: Optimised Si and SiN loop-mirror structures in Lumerical FDTD/MODE, analysed and
+: Optimized Si and SiN loop-mirror structures in Lumerical FDTD/MODE, analyzed and
   mitigated thermal crosstalk between MZI arms (Lumerical HEAT), and explored multi-ring
   mirrors giving Vernier FSRs with **SMSR > 16 dB**.
 
@@ -52,7 +52,7 @@ All in **Prof. Di Liang's LSIP group**, University of Michigan, Ann Arbor.
 
 - **Programming** — Python, MATLAB, C++, Java, Swift, LaTeX
 - **Simulation & design** — Ansys HFSS, COMSOL, Lumerical (FDTD, MODE, INTERCONNECT, CHARGE), Tidy3D, Optiwave, KLayout, gdsfactory
-- **RF & optical characterisation** — Keysight M8195A AWG, Keysight PNA (to 110 GHz), high-speed oscilloscopes, optical spectrum analysers
+- **RF & optical characterization** — Keysight M8195A AWG, Keysight PNA (to 110 GHz), high-speed oscilloscopes, optical spectrum analyzers
 - **Cleanroom fabrication** — lithography (JEOL e-beam, Heidelberg DWL66+), thin-film deposition (e-beam, ALD, PECVD), etching (ICP-RIE, ion mill, XeF₂), metrology (SEM, AFM, ellipsometer)
 - **Languages** — Chinese (native), English
 
