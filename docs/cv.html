@@ -45,44 +45,59 @@ window.MathJax = {tex: {inlineMath: [['$', '$'], ['\\(', '\\)']]}, options: {ski
 <h2 id="education">Education</h2>
 <dl>
 <dt><strong>PhD, Electrical and Computer Engineering</strong> — University of Michigan, Ann Arbor, Jan 2026 – present</dt>
-<dd>Thin-film lithium tantalate electro-optic modulators, LSIP group. Advisor: Prof. Di Liang.</dd>
-<dt><strong>Bachelor of Electrical Engineering</strong> — University of Michigan, Ann Arbor, 2022 – Dec 2025</dt>
-<dd>GPA 4.0/4.0, completed in 3.5 years. University Honors and Dean&rsquo;s List, 2022–2025;
-  James B. Angell Scholar; EECS Outstanding Research Award, 2024–25.
-  <!-- TODO: confirm the start date. The PDF CV says "Dec 2022", which is only
-       three years and conflicts with "completed in 3.5 years". --></dd>
+<dd>Advisor: Prof. Di Liang. Research mentor: Dr. Mengyue Xu.</dd>
+<dt><strong>Bachelor of Electrical Engineering</strong> — University of Michigan, Ann Arbor, Dec 2023 – Dec 2025</dt>
+<dd>GPA 4.0/4.0. EECS Outstanding Research Award (2024–25); University Honors and Dean&rsquo;s List;
+  James B. Angell Scholar.</dd>
+<dt><strong>Electrical Engineering</strong> — University of California, Santa Barbara, Sept 2022 – Dec 2023</dt>
+<dd>GPA 3.98/4.0, before transferring to Michigan. Dean&rsquo;s List; Best Hardware Award,
+  UCSB Science Symposium.</dd>
 </dl>
 <h2 id="research-experience">Research experience</h2>
-<p>All in <strong>Prof. Di Liang&rsquo;s LSIP group</strong>, University of Michigan, Ann Arbor.</p>
+<p><strong>Large-Scale Integrated Photonics (LSIP) group</strong>, University of Michigan, Ann Arbor.
+Graduate Research Assistant, Jan 2026 – present; Undergraduate Researcher, Aug 2024 – Dec 2025.</p>
 <dl>
-<dt><strong>Integrated photonics on thin-film lithium tantalate / lithium niobate</strong> — May 2025 – present</dt>
-<dd>Joint supervision with Dr. Mengyue Xu. End-to-end design and fabrication of monolithic
-  TFLT/TFLN devices (EBL, etching, lift-off), reaching <strong>&lt; 0.2 dB/cm</strong> propagation loss and
-  intrinsic <strong>Q &gt; 600,000</strong>. O-band MZMs with a record-high bandwidth/$V_\pi^2$ metric:
-  <strong>3-dB bandwidth &gt; 110 GHz at $V_\pi$ = 1 V</strong>, with the RF characterization to 110 GHz
-  carried out independently on a VNA. With Nokia Bell Labs, validated the platform in
-  high-speed transmission at <strong>768 (536) Gbit/s</strong> line (net) using PAM4/6/8 and PS-PAM16.</dd>
-<dt><strong>Micro-transfer-printed TFLN-on-silicon</strong> — May 2025 – present</dt>
-<dd>Michigan Undergraduate Research in Quantum (MURiQ) program. Led fabrication of
-  heterogeneous TFLN-on-Si devices by micro-transfer printing, and contributed device
-  designs and layouts to an <strong>Intel multi-project wafer run</strong>.</dd>
-<dt><strong>Silicon photonic neural network architecture</strong> — Aug 2024 – present</dt>
-<dd>PURE-ECE program. Proposed a compressed optical neural network architecture for AI
-  acceleration: <strong>132.2 TOPS/mm²</strong> throughput and a <strong>332× chip-area reduction</strong> for a
-  scaled-up 784×784 MNIST network. Accepted to the <em>2025 IEEE Silicon Photonics Conference</em>.</dd>
-<dt><strong>On-chip MDM and CWDM devices</strong> — Oct 2024 – present</dt>
-<dd>A 1×4 CWDM structure on the <strong>AIM Photonics</strong> silicon platform as part of new PDK
-  development, a broadband 3 dB add–drop coupler with fabrication-tolerance optimization,
-  and a 1×4 mode-division-multiplexing structure on SiN.</dd>
-<dt><strong>Loop mirrors for an ultralow-noise widely tunable laser</strong> — Feb 2024 – Sept 2024</dt>
-<dd>Optimized Si and SiN loop-mirror structures in Lumerical FDTD/MODE, analyzed and
-  mitigated thermal crosstalk between MZI arms (Lumerical HEAT), and explored multi-ring
-  mirrors giving Vernier FSRs with <strong>SMSR &gt; 16 dB</strong>.</dd>
+<dt><strong>Heterogeneous TFLN / SiN / Si electro-optic modulator platform</strong> — 2026 – present</dt>
+<dd>A heterogeneous platform pairing high-speed TFLN modulation with passive Si/SiN circuitry.
+  Developed a <strong>localized silicon-removal scheme</strong> beneath the traveling-wave electrodes that
+  suppresses RF substrate loss from the thin buried oxide and relaxes the conventional
+  bandwidth–$V_\pi$ trade-off. Co-designed SiN-loaded waveguides and capacitance-loaded
+  traveling-wave electrodes (CL-TWEs) in Lumerical, COMSOL, and Ansys HFSS, optimizing RF
+  attenuation, 50 Ω impedance, and microwave–optical velocity matching. Target: <strong>&gt; 110 GHz</strong>
+  electro-optic bandwidth at <strong>$V_\pi$ &lt; 2 V</strong>.</dd>
+<dt><strong>High-speed thin-film LiTaO₃ / LiNbO₃ modulators and optical interconnects</strong> — 2024 – present</dt>
+<dd>Designed, fabricated, and experimentally validated thin-film LiTaO₃/LiNbO₃ devices,
+  co-optimizing optical waveguides and 50 Ω traveling-wave electrodes in Lumerical MODE/FDTD,
+  COMSOL, and Ansys HFSS. Built an end-to-end nanofabrication process (EBL, dry etching,
+  thin-film deposition, metal lift-off) reaching <strong>propagation loss below 0.1 dB/cm</strong> and
+  <strong>intrinsic $Q$ above 2,000,000</strong>. Demonstrated a modulator with <strong>&gt; 110 GHz</strong> 3-dB
+  electro-optic bandwidth at <strong>$V_\pi \approx 1$ V</strong>, and independently performed the broadband
+  VNA and S-parameter characterization to 110 GHz. With <strong>Nokia Bell Labs</strong>, ran high-speed
+  optical-link experiments reaching <strong>768 Gb/s gross (536 Gb/s net)</strong>. Co-first author of an
+  OFC 2026 post-deadline paper and an OFC 2026 contributed oral paper.</dd>
+<dt><strong>Heterogeneous TFLN-on-silicon integration and MPW tape-out</strong> — May 2025 – present</dt>
+<dd>Led end-to-end fabrication of heterogeneous TFLN-on-silicon devices by micro-transfer
+  printing, and contributed device designs and layouts to an <strong>Intel multi-project wafer run</strong>.
+  Completed a monolithic silicon process flow in one week (EBL, etching, deposition, bonding).</dd>
+<dt><strong>Silicon-photonic neural-network accelerator</strong> — Feb 2024 – Sept 2024</dt>
+<dd>Architected a compressed silicon-photonic accelerator for scalable, area-efficient
+  matrix–vector multiplication in AI inference. Projected <strong>132.2 TOPS/mm²</strong> compute density
+  and a <strong>332× reduction in photonic-core area</strong> for a 784×784 MNIST layer relative to a
+  conventional uncompressed implementation.</dd>
+<dt><strong>Wavelength- and mode-division multiplexing devices</strong></dt>
+<dd>PDK-compatible 1×4 CWDM and 1×4 MDM multiplexers/demultiplexers on the <strong>AIM Photonics</strong>
+  silicon and SiN platforms.</dd>
+<dt><strong>Loop-mirror and Vernier-reflector design for widely tunable lasers</strong></dt>
+<dd>Silicon and silicon-nitride loop-mirror reflectors in Lumerical MODE/FDTD, optimizing
+  waveguide geometry and coupling ratios for low loss and wide tuning range. Quantified
+  heater-induced thermal crosstalk between MZI arms with coupled optical–thermal simulations
+  (Lumerical HEAT), and improved tuning efficiency and thermal isolation through heater layout
+  and device geometry.</dd>
 </dl>
 <h2 id="technical-skills">Technical skills</h2>
 <ul>
 <li><strong>Programming</strong> — Python, MATLAB, C++, Java, Swift, LaTeX</li>
-<li><strong>Simulation &amp; design</strong> — Ansys HFSS, COMSOL, Lumerical (FDTD, MODE, INTERCONNECT, CHARGE), Tidy3D, Optiwave, KLayout, gdsfactory</li>
+<li><strong>Simulation &amp; design</strong> — Ansys HFSS, COMSOL, Lumerical (FDTD, MODE, HEAT, INTERCONNECT, CHARGE), Tidy3D, Optiwave, KLayout, gdsfactory</li>
 <li><strong>RF &amp; optical characterization</strong> — Keysight M8195A AWG, Keysight PNA (to 110 GHz), high-speed oscilloscopes, optical spectrum analyzers</li>
 <li><strong>Cleanroom fabrication</strong> — lithography (JEOL e-beam, Heidelberg DWL66+), thin-film deposition (e-beam, ALD, PECVD), etching (ICP-RIE, ion mill, XeF₂), metrology (SEM, AFM, ellipsometer)</li>
 <li><strong>Languages</strong> — Chinese (native), English</li>
@@ -94,7 +109,8 @@ window.MathJax = {tex: {inlineMath: [['$', '$'], ['\\(', '\\)']]}, options: {ski
 <li><strong>CRA Outstanding Undergraduate Researcher Award, Honorable Mention</strong> — Computing Research Association, 2025–26</li>
 <li><strong>EECS Outstanding Research Award</strong> — University of Michigan, 2024–25</li>
 <li><strong>Ernest W. Reynolds Endowed Scholarship in Electrical Engineering</strong> — University of Michigan, 2025</li>
-<li><strong>University Honors</strong>, <strong>Dean&rsquo;s List</strong>, and <strong>James B. Angell Scholar</strong> (2025) — University of Michigan, 2022–2025</li>
+<li><strong>University Honors</strong>, <strong>Dean&rsquo;s List</strong>, and <strong>James B. Angell Scholar</strong> (2025) — University of Michigan</li>
+<li><strong>Best Hardware Award</strong>, UCSB Science Symposium; <strong>Dean&rsquo;s List</strong> — University of California, Santa Barbara, 2023</li>
 </ul>
 <p>Details on the <a href="/awards.html">awards page</a>.</p>
 </article>

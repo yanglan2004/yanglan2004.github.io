@@ -149,7 +149,12 @@ awards:
   - name: "University Honors, Dean's List, and James B. Angell Scholar (2025)"
     org: "University of Michigan"
     year: 2025
-    year_display: "2022–2025"
+    year_display: "2024–2025"
+    note: ""
+
+  - name: "Best Hardware Award, UCSB Science Symposium; Dean's List"
+    org: "University of California, Santa Barbara"
+    year: 2023
     note: ""
 
 footer_note: "Built with a small Python script. Source on GitHub."

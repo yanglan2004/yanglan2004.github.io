@@ -9,49 +9,67 @@ math: true
 ## Education
 
 **PhD, Electrical and Computer Engineering** — University of Michigan, Ann Arbor, Jan 2026 – present
-: Thin-film lithium tantalate electro-optic modulators, LSIP group. Advisor: Prof. Di Liang.
+: Advisor: Prof. Di Liang. Research mentor: Dr. Mengyue Xu.
 
-**Bachelor of Electrical Engineering** — University of Michigan, Ann Arbor, 2022 – Dec 2025
-: GPA 4.0/4.0, completed in 3.5 years. University Honors and Dean's List, 2022–2025;
-  James B. Angell Scholar; EECS Outstanding Research Award, 2024–25.
-  <!-- TODO: confirm the start date. The PDF CV says "Dec 2022", which is only
-       three years and conflicts with "completed in 3.5 years". -->
+**Bachelor of Electrical Engineering** — University of Michigan, Ann Arbor, Dec 2023 – Dec 2025
+: GPA 4.0/4.0. EECS Outstanding Research Award (2024–25); University Honors and Dean's List;
+  James B. Angell Scholar.
+
+**Electrical Engineering** — University of California, Santa Barbara, Sept 2022 – Dec 2023
+: GPA 3.98/4.0, before transferring to Michigan. Dean's List; Best Hardware Award,
+  UCSB Science Symposium.
+
 ## Research experience
 
-All in **Prof. Di Liang's LSIP group**, University of Michigan, Ann Arbor.
+**Large-Scale Integrated Photonics (LSIP) group**, University of Michigan, Ann Arbor.
+Graduate Research Assistant, Jan 2026 – present; Undergraduate Researcher, Aug 2024 – Dec 2025.
 
-**Integrated photonics on thin-film lithium tantalate / lithium niobate** — May 2025 – present
-: Joint supervision with Dr. Mengyue Xu. End-to-end design and fabrication of monolithic
-  TFLT/TFLN devices (EBL, etching, lift-off), reaching **< 0.2 dB/cm** propagation loss and
-  intrinsic **Q > 600,000**. O-band MZMs with a record-high bandwidth/$V_\pi^2$ metric:
-  **3-dB bandwidth > 110 GHz at $V_\pi$ = 1 V**, with the RF characterization to 110 GHz
-  carried out independently on a VNA. With Nokia Bell Labs, validated the platform in
-  high-speed transmission at **768 (536) Gbit/s** line (net) using PAM4/6/8 and PS-PAM16.
+**Heterogeneous TFLN / SiN / Si electro-optic modulator platform** — 2026 – present
+: A heterogeneous platform pairing high-speed TFLN modulation with passive Si/SiN circuitry.
+  Developed a **localized silicon-removal scheme** beneath the traveling-wave electrodes that
+  suppresses RF substrate loss from the thin buried oxide and relaxes the conventional
+  bandwidth–$V_\pi$ trade-off. Co-designed SiN-loaded waveguides and capacitance-loaded
+  traveling-wave electrodes (CL-TWEs) in Lumerical, COMSOL, and Ansys HFSS, optimizing RF
+  attenuation, 50 Ω impedance, and microwave–optical velocity matching. Target: **> 110 GHz**
+  electro-optic bandwidth at **$V_\pi$ < 2 V**.
 
-**Micro-transfer-printed TFLN-on-silicon** — May 2025 – present
-: Michigan Undergraduate Research in Quantum (MURiQ) program. Led fabrication of
-  heterogeneous TFLN-on-Si devices by micro-transfer printing, and contributed device
-  designs and layouts to an **Intel multi-project wafer run**.
+**High-speed thin-film LiTaO₃ / LiNbO₃ modulators and optical interconnects** — 2024 – present
+: Designed, fabricated, and experimentally validated thin-film LiTaO₃/LiNbO₃ devices,
+  co-optimizing optical waveguides and 50 Ω traveling-wave electrodes in Lumerical MODE/FDTD,
+  COMSOL, and Ansys HFSS. Built an end-to-end nanofabrication process (EBL, dry etching,
+  thin-film deposition, metal lift-off) reaching **propagation loss below 0.1 dB/cm** and
+  **intrinsic $Q$ above 2,000,000**. Demonstrated a modulator with **> 110 GHz** 3-dB
+  electro-optic bandwidth at **$V_\pi \approx 1$ V**, and independently performed the broadband
+  VNA and S-parameter characterization to 110 GHz. With **Nokia Bell Labs**, ran high-speed
+  optical-link experiments reaching **768 Gb/s gross (536 Gb/s net)**. Co-first author of an
+  OFC 2026 post-deadline paper and an OFC 2026 contributed oral paper.
 
-**Silicon photonic neural network architecture** — Aug 2024 – present
-: PURE-ECE program. Proposed a compressed optical neural network architecture for AI
-  acceleration: **132.2 TOPS/mm²** throughput and a **332× chip-area reduction** for a
-  scaled-up 784×784 MNIST network. Accepted to the *2025 IEEE Silicon Photonics Conference*.
+**Heterogeneous TFLN-on-silicon integration and MPW tape-out** — May 2025 – present
+: Led end-to-end fabrication of heterogeneous TFLN-on-silicon devices by micro-transfer
+  printing, and contributed device designs and layouts to an **Intel multi-project wafer run**.
+  Completed a monolithic silicon process flow in one week (EBL, etching, deposition, bonding).
 
-**On-chip MDM and CWDM devices** — Oct 2024 – present
-: A 1×4 CWDM structure on the **AIM Photonics** silicon platform as part of new PDK
-  development, a broadband 3 dB add–drop coupler with fabrication-tolerance optimization,
-  and a 1×4 mode-division-multiplexing structure on SiN.
+**Silicon-photonic neural-network accelerator** — Feb 2024 – Sept 2024
+: Architected a compressed silicon-photonic accelerator for scalable, area-efficient
+  matrix–vector multiplication in AI inference. Projected **132.2 TOPS/mm²** compute density
+  and a **332× reduction in photonic-core area** for a 784×784 MNIST layer relative to a
+  conventional uncompressed implementation.
 
-**Loop mirrors for an ultralow-noise widely tunable laser** — Feb 2024 – Sept 2024
-: Optimized Si and SiN loop-mirror structures in Lumerical FDTD/MODE, analyzed and
-  mitigated thermal crosstalk between MZI arms (Lumerical HEAT), and explored multi-ring
-  mirrors giving Vernier FSRs with **SMSR > 16 dB**.
+**Wavelength- and mode-division multiplexing devices**
+: PDK-compatible 1×4 CWDM and 1×4 MDM multiplexers/demultiplexers on the **AIM Photonics**
+  silicon and SiN platforms.
+
+**Loop-mirror and Vernier-reflector design for widely tunable lasers**
+: Silicon and silicon-nitride loop-mirror reflectors in Lumerical MODE/FDTD, optimizing
+  waveguide geometry and coupling ratios for low loss and wide tuning range. Quantified
+  heater-induced thermal crosstalk between MZI arms with coupled optical–thermal simulations
+  (Lumerical HEAT), and improved tuning efficiency and thermal isolation through heater layout
+  and device geometry.
 
 ## Technical skills
 
 - **Programming** — Python, MATLAB, C++, Java, Swift, LaTeX
-- **Simulation & design** — Ansys HFSS, COMSOL, Lumerical (FDTD, MODE, INTERCONNECT, CHARGE), Tidy3D, Optiwave, KLayout, gdsfactory
+- **Simulation & design** — Ansys HFSS, COMSOL, Lumerical (FDTD, MODE, HEAT, INTERCONNECT, CHARGE), Tidy3D, Optiwave, KLayout, gdsfactory
 - **RF & optical characterization** — Keysight M8195A AWG, Keysight PNA (to 110 GHz), high-speed oscilloscopes, optical spectrum analyzers
 - **Cleanroom fabrication** — lithography (JEOL e-beam, Heidelberg DWL66+), thin-film deposition (e-beam, ALD, PECVD), etching (ICP-RIE, ion mill, XeF₂), metrology (SEM, AFM, ellipsometer)
 - **Languages** — Chinese (native), English
@@ -63,6 +81,7 @@ All in **Prof. Di Liang's LSIP group**, University of Michigan, Ann Arbor.
 - **CRA Outstanding Undergraduate Researcher Award, Honorable Mention** — Computing Research Association, 2025–26
 - **EECS Outstanding Research Award** — University of Michigan, 2024–25
 - **Ernest W. Reynolds Endowed Scholarship in Electrical Engineering** — University of Michigan, 2025
-- **University Honors**, **Dean's List**, and **James B. Angell Scholar** (2025) — University of Michigan, 2022–2025
+- **University Honors**, **Dean's List**, and **James B. Angell Scholar** (2025) — University of Michigan
+- **Best Hardware Award**, UCSB Science Symposium; **Dean's List** — University of California, Santa Barbara, 2023
 
 Details on the [awards page](/awards.html).
