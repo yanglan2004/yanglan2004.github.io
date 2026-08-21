@@ -17,6 +17,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import hashlib
+import json
 import re
 import shutil
 import xml.sax.saxutils as sax
@@ -57,6 +58,49 @@ def render_md(text: str) -> str:
 def bold_stars(text: str) -> str:
     """`**name**` -> `<strong>name</strong>`, used for author lists."""
     return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", sax.escape(text))
+
+
+def page_url(rel_path: str) -> str:
+    """Site-root-relative URL for a generated file (index.html -> directory URL)."""
+    url = "/" + rel_path
+    return url[: -len("index.html")] if url.endswith("index.html") else url
+
+
+def build_person_ld(site: dict, shown_links: list[dict]) -> str:
+    """schema.org Person block, serialised here so Jinja never HTML-escapes the URLs."""
+    base = (site.get("url") or "").rstrip("/")
+    data = {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": site.get("name"),
+        "url": f"{base}/",
+        "image": f"{base}{site.get('photo', '')}",
+        "email": f"mailto:{site.get('email', '')}",
+        "jobTitle": "PhD Student",
+        "description": site.get("description"),
+        "affiliation": {
+            "@type": "CollegeOrUniversity",
+            "name": "University of Michigan",
+            "url": "https://umich.edu/",
+        },
+        "knowsAbout": site.get("research_interests") or [],
+        "sameAs": [l["url"] for l in shown_links if l["url"].startswith("http")],
+    }
+    # keep the JSON from ever closing the surrounding <script> tag
+    return json.dumps(data, indent=2, ensure_ascii=False).replace("<", "\\u003c")
+
+
+def build_sitemap(site: dict, urls: list[str], today: dt.date) -> str:
+    base = (site.get("url") or "").rstrip("/")
+    entries = "\n".join(
+        f"  <url><loc>{base}{u}</loc><lastmod>{today.isoformat()}</lastmod></url>"
+        for u in sorted(set(urls))
+    )
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{entries}
+</urlset>
+"""
 
 
 def write(rel_path: str, html: str) -> Path:
@@ -181,13 +225,15 @@ def build() -> None:
         data[stem] = {"entries": entry_items, "groups": entry_groups}
 
     today = dt.date.today()
+    shown_links = [l for l in (site.get("links") or []) if l.get("url")]
     env.globals.update(
         data=data,
+        person_ld=build_person_ld(site, shown_links),
         asset_v=hashlib.sha256(css).hexdigest()[:8],   # cache-busting fingerprint for style.css
         site=site,
         build_year=today.year,
         build_date=today.strftime("%B %Y"),
-        links=[l for l in (site.get("links") or []) if l.get("url")],
+        links=shown_links,
     )
 
     if OUT.exists():
@@ -205,7 +251,7 @@ def build() -> None:
         if stem in DATA_PAGES:                          # entries come from site.yaml
             spec = DATA_PAGES[stem]
             page = {"title": meta.get("title", spec["title"]), "nav_active": f"/{stem}.html",
-                    "heading": meta.get("heading"),
+                    "heading": meta.get("heading"), "url": f"/{stem}.html",
                     "math": bool(meta.get("math")), "description": meta.get("description")}
             html = env.get_template(spec["template"]).render(page=page, intro=content)
             made.append(str(write(f"{stem}.html", html).relative_to(OUT)))
@@ -222,6 +268,7 @@ def build() -> None:
             "math": bool(meta.get("math")),
             "description": meta.get("description"),
             "nav_active": "/" if is_home else f"/{stem}.html",
+            "url": "/" if is_home else f"/{stem}.html",
         }
         template = meta.get("template") or ("home.html" if is_home else "page.html")
 
@@ -239,7 +286,7 @@ def build() -> None:
     if (ROOT / "content" / "blog.md").exists():
         blog_meta, blog_body = parse_md_file(ROOT / "content" / "blog.md")
     blog_page = {"title": blog_meta.get("title", "Blog"), "nav_active": "/blog/",
-                 "description": blog_meta.get("description")}
+                 "url": "/blog/", "description": blog_meta.get("description")}
     html = env.get_template("blog_index.html").render(
         page=blog_page, intro=render_md(blog_body), posts=posts)
     made.append(str(write("blog/index.html", html).relative_to(OUT)))
@@ -251,6 +298,12 @@ def build() -> None:
     # assets, feed, and the flag that tells GitHub Pages not to run Jekyll
     shutil.copytree(ROOT / "assets", OUT / "assets")
     (OUT / "feed.xml").write_text(build_feed(site, posts), encoding="utf-8")
+
+    base = (site.get("url") or "").rstrip("/")
+    (OUT / "sitemap.xml").write_text(
+        build_sitemap(site, [page_url(m) for m in made], today), encoding="utf-8")
+    (OUT / "robots.txt").write_text(
+        f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
     if (ROOT / "CNAME").exists():
         shutil.copy(ROOT / "CNAME", OUT / "CNAME")

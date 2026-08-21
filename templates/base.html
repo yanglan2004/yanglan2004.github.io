@@ -6,9 +6,25 @@
 <title>{% if page.title and not page.is_home %}{{ page.title }} · {{ site.name }}{% else %}{{ site.name }}{% if site.tagline %} · {{ site.tagline }}{% endif %}{% endif %}</title>
 <meta name="description" content="{{ page.description or site.description }}">
 <meta name="author" content="{{ site.name }}">
+{%- set base = site.url|default('', true)|trim('/') %}
+{%- set canonical = base ~ (page.url or '/') %}
+<link rel="canonical" href="{{ canonical }}">
 <meta property="og:title" content="{{ page.title or site.name }}">
 <meta property="og:description" content="{{ page.description or site.description }}">
-<meta property="og:type" content="website">
+<meta property="og:type" content="{% if page.date %}article{% else %}website{% endif %}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:site_name" content="{{ site.name }}">
+{%- if site.photo %}
+<meta property="og:image" content="{{ base }}{{ site.photo }}">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="{{ base }}{{ site.photo }}">
+{%- endif %}
+<link rel="alternate" type="application/rss+xml" title="{{ site.name }} — Blog" href="/feed.xml">
+{%- if page.is_home %}
+<script type="application/ld+json">
+{{ person_ld|safe }}
+</script>
+{%- endif %}
 <script>
 // Set the theme before first paint so dark mode does not flash white
 (function () {

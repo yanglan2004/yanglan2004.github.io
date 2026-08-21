@@ -11,7 +11,7 @@ affiliation: ""                   # leave empty to hide this line
 location: "Ann Arbor, MI, USA"
 email: "yanglan@umich.edu"
 photo: "/assets/profile.jpg"
-description: "Yang Lan — PhD student in the LSIP group at the University of Michigan, working on thin-film lithium tantalate electro-optic modulators."
+description: "I am a PhD student in Electrical and Computer Engineering at the University of Michigan, working on thin-film lithium tantalate electro-optic modulators. I am a recipient of the 2026 Qualcomm Innovation Fellowship."
 lang: "en"
 default_theme: "dark"             # dark / light / auto (auto follows the visitor OS setting)
 url: "https://yanglan2004.github.io"
