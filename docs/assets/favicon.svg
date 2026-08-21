@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="YL">
   <defs>
+    <clipPath id="tileClip"><rect width="64" height="64" rx="14"/></clipPath>
     <linearGradient id="tile" x1="0" y1="0" x2="0.4" y2="1">
       <stop offset="0" stop-color="#13272a"/>
       <stop offset="1" stop-color="#08110f"/>
@@ -10,20 +11,22 @@
       <stop offset="1"    stop-color="#279a92"/>
     </linearGradient>
     <radialGradient id="flare" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0"    stop-color="#ffffff" stop-opacity="0.85"/>
-      <stop offset="0.4"  stop-color="#9ff3e8" stop-opacity="0.35"/>
-      <stop offset="1"    stop-color="#5fc8c0" stop-opacity="0"/>
+      <stop offset="0"   stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="0.4" stop-color="#9ff3e8" stop-opacity="0.32"/>
+      <stop offset="1"   stop-color="#5fc8c0" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
-  <rect width="64" height="64" rx="14" fill="url(#tile)"/>
+  <g clip-path="url(#tileClip)">
+    <rect width="64" height="64" fill="url(#tile)"/>
 
-  <g fill="none" stroke="url(#ink)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M12 15 L22 30 L32 15"/>   <!-- Y arms -->
-    <path d="M22 30 L22 49"/>          <!-- Y stem -->
-    <path d="M41 15 L41 49 L53 49"/>   <!-- L -->
+    <g fill="none" stroke="url(#ink)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M15 18 L23 30 L31 18"/>   <!-- Y arms -->
+      <path d="M23 30 L23 46"/>          <!-- Y stem -->
+      <path d="M40 18 L40 46 L49 46"/>   <!-- L -->
+    </g>
+
+    <circle cx="49" cy="46" r="6.5" fill="url(#flare)"/>
+    <circle cx="49" cy="46" r="2" fill="#ffffff"/>
   </g>
-
-  <circle cx="53" cy="49" r="7" fill="url(#flare)"/>
-  <circle cx="53" cy="49" r="2.2" fill="#ffffff"/>
 </svg>
