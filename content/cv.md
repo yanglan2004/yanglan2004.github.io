@@ -23,48 +23,14 @@ math: true
 
 **Large-Scale Integrated Photonics (LSIP) group**, University of Michigan, Ann Arbor.
 Graduate Research Assistant, Jan 2026 – present; Undergraduate Researcher, Aug 2024 – Dec 2025.
+Advisor: Prof. Di Liang. Research mentor: Dr. Mengyue Xu.
 
-**Heterogeneous TFLN / SiN / Si electro-optic modulator platform** — 2026 – present
-: A heterogeneous platform pairing high-speed TFLN modulation with passive Si/SiN circuitry.
-  Developed a **localized silicon-removal scheme** beneath the traveling-wave electrodes that
-  suppresses RF substrate loss from the thin buried oxide and relaxes the conventional
-  bandwidth–$V_\pi$ trade-off. Co-designed SiN-loaded waveguides and capacitance-loaded
-  traveling-wave electrodes (CL-TWEs) in Lumerical, COMSOL, and Ansys HFSS, optimizing RF
-  attenuation, 50 Ω impedance, and microwave–optical velocity matching. Target: **> 110 GHz**
-  electro-optic bandwidth at **$V_\pi$ < 2 V**.
-
-**High-speed thin-film LiTaO₃ / LiNbO₃ modulators and optical interconnects** — 2024 – present
-: Designed, fabricated, and experimentally validated thin-film LiTaO₃/LiNbO₃ devices,
-  co-optimizing optical waveguides and 50 Ω traveling-wave electrodes in Lumerical MODE/FDTD,
-  COMSOL, and Ansys HFSS. Built an end-to-end nanofabrication process (EBL, dry etching,
-  thin-film deposition, metal lift-off) reaching **propagation loss below 0.1 dB/cm** and
-  **intrinsic $Q$ above 2,000,000**. Demonstrated a modulator with **> 110 GHz** 3-dB
-  electro-optic bandwidth at **$V_\pi \approx 1$ V**, and independently performed the broadband
-  VNA and S-parameter characterization to 110 GHz. With **Nokia Bell Labs**, ran high-speed
-  optical-link experiments reaching **768 Gb/s gross (536 Gb/s net)**. Co-first author of an
-  OFC 2026 post-deadline paper and an OFC 2026 contributed oral paper.
-
-**Heterogeneous TFLN-on-silicon integration and MPW tape-out** — May 2025 – present
-: Led end-to-end fabrication of heterogeneous TFLN-on-silicon devices by micro-transfer
-  printing, and contributed device designs and layouts to an **Intel multi-project wafer run**.
-  Completed a monolithic silicon process flow in one week (EBL, etching, deposition, bonding).
-
-**Silicon-photonic neural-network accelerator** — Feb 2024 – Sept 2024
-: Architected a compressed silicon-photonic accelerator for scalable, area-efficient
-  matrix–vector multiplication in AI inference. Projected **132.2 TOPS/mm²** compute density
-  and a **332× reduction in photonic-core area** for a 784×784 MNIST layer relative to a
-  conventional uncompressed implementation.
-
-**Wavelength- and mode-division multiplexing devices**
-: PDK-compatible 1×4 CWDM and 1×4 MDM multiplexers/demultiplexers on the **AIM Photonics**
-  silicon and SiN platforms.
-
-**Loop-mirror and Vernier-reflector design for widely tunable lasers**
-: Silicon and silicon-nitride loop-mirror reflectors in Lumerical MODE/FDTD, optimizing
-  waveguide geometry and coupling ratios for low loss and wide tuning range. Quantified
-  heater-induced thermal crosstalk between MZI arms with coupled optical–thermal simulations
-  (Lumerical HEAT), and improved tuning efficiency and thermal isolation through heater layout
-  and device geometry.
+- **Heterogeneous TFLN / SiN / Si electro-optic modulator platform** — 2026 – present
+- **High-speed thin-film LiTaO₃ / LiNbO₃ modulators and optical interconnects** — 2024 – present
+- **Heterogeneous TFLN-on-silicon integration and MPW tape-out** — May 2025 – present
+- **Silicon-photonic neural-network accelerator** — Feb 2024 – Sept 2024
+- **Wavelength- and mode-division multiplexing devices**
+- **Loop-mirror and Vernier-reflector design for widely tunable lasers**
 
 ## Technical skills
 
