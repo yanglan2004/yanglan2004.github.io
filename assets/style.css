@@ -16,7 +16,7 @@
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", "PingFang SC",
           "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
   --mono: "SF Mono", "JetBrains Mono", Menlo, Consolas, "Liberation Mono", monospace;
-  --measure: 56rem;    /* one container width for header, hero, prose, lists, footer */
+  --measure: 65rem;    /* one container width for header, hero, prose, lists, footer */
   --longform: 44rem;   /* the one exception: blog posts, where shorter lines read better */
 }
 
